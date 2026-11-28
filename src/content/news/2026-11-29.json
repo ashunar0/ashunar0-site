@@ -1,0 +1,94 @@
+{
+  "stories": [
+    {
+      "title": "Cloudflare Rules が HMAC 署名と SigV4 鍵導出に対応",
+      "main": "https://x.com/CFchangelog/status/2126617290212794705",
+      "body": "Cloudflare の Rules が HMAC 署名と SigV4 の鍵導出をサポートし、非公開の S3 や GCS バケットへのリクエストをその場で署名できるようになった。同じ日に、レスポンスの Cookie を名前で調べる http.response.set_cookies、レスポンス側フィルタでの IP / ASN リスト、multipart の各パートのヘッダーと preamble を調べるフィールドも追加された。",
+      "around": [
+        {
+          "url": "https://x.com/CFchangelog/status/2126639924422357179",
+          "name": "Cloudflare Changelog",
+          "summary": "Transform Rules で http.response.set_cookies を使い、レスポンス Cookie の値を名前で確認できる"
+        },
+        {
+          "url": "https://x.com/CFchangelog/status/2126639958358397412",
+          "name": "Cloudflare Changelog",
+          "summary": "レスポンス側フィルタで IP / ASN リストを使え、リクエスト側と同じネットワークグループを再利用できる"
+        },
+        {
+          "url": "https://x.com/CFchangelog/status/2126639960166142182",
+          "name": "Cloudflare Changelog",
+          "summary": "multipart の特定パートのヘッダー（x-upload-tag など）や preamble を Rules で照合できる"
+        }
+      ]
+    },
+    {
+      "title": "Vitest 5.1 に変更分だけテストを走らせる 2 つのフラグ",
+      "main": "https://x.com/voidzerodev/status/2126647380334285298",
+      "body": "VoidZero が Vitest 5.1 の新フラグを紹介した。--changed は指定した Git ref 以降の変更に影響するテストを、--since-last-run は前回の実行以降に変わったテストファイルを Git なしで実行する。エージェントに伝えるため AGENTS.md に書いておくことも勧めている。",
+      "around": []
+    },
+    {
+      "title": "Claude Code で同じツール実行が二重に走るバグが報告される",
+      "main": "https://x.com/bebuu_ai/status/2126689197184745884",
+      "body": "Claude Code v2.1.330 と v2.1.332 で、ツール呼び出しがセッションのトランスクリプトに保存される前に実行されることがあるという issue が報告された。その間にクラッシュしてセッションを再開すると、同じ操作がもう一度実行されうる。40 社に請求書を送るスクリプトでの検証では、45 回の再開のうち 2 回で全 40 社に重複メールが送られ、再現は 20/20 だったとされる。",
+      "around": []
+    },
+    {
+      "title": "Todoist への攻撃、AI コードレビューが悪意ある PR を見逃す",
+      "main": "https://x.com/amix3k/status/2126620966612529395",
+      "body": "Todoist の Amir Salihefendić さんによると、先日の攻撃で攻撃者はデータを持ち出すコードを含む PR を出したが、社内の AI コードレビュアーはそれを普通の PR としてレビューした。厳しいガードレールなしに AI に常識や自律性を期待するのは危険だと述べている。",
+      "around": [
+        {
+          "url": "https://x.com/mrkaran_/status/2126647996335202339",
+          "name": "Karan Sharma",
+          "summary": "セキュリティプロファイルを備えたオープンソースのコードレビューツール Hodor を紹介"
+        }
+      ]
+    },
+    {
+      "title": "Durable Objects の上に etcd 互換 API や Perl の REPL",
+      "main": "https://x.com/erayajk/status/2126643272760041710",
+      "body": "Eray さんが Redis と Postgres に続き、etcd v3 API のサブセットを Durable Objects 上に作った。変更なしの etcdctl から Worker の TCP、Durable Object、ステートレスな Go の gRPC/mTLS コンテナへとつながり、KV・watch・lease の状態は Durable Objects に置く。syumai さんは perl-wasm で任意の Perl を Workers 上で動かし、linear memory を Durable Objects の SQLite に保存して REPL を動かすサンプルを紹介した。",
+      "around": [
+        {
+          "url": "https://x.com/__syumai/status/2126553957254541450",
+          "name": "syumai",
+          "summary": "perl-wasm を使い Workers 上で Perl を動かす Playground。linear memory を DO の SQLite にダンプして REPL も動く"
+        },
+        {
+          "url": "https://x.com/DominikTornow/status/2126752994515456077",
+          "name": "Dominik Tornow",
+          "summary": "Cloudflare は Durable Objects を先に作り、その上に durable execution を載せた。層の順序が正しい"
+        },
+        {
+          "url": "https://x.com/DominikTornow/status/2126685044110660018",
+          "name": "Dominik Tornow",
+          "summary": "Durable Objects は 2020 年の時点で時代の先を行っていて、今もそうだ"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "title": "Workers のサブリクエストで DNS エラーによる 403 が発生",
+      "summary": "Cloudflare Workers のサブリクエストが断続的な DNS エラーで HTTP 403（error 1000）を返す障害があった。Cloudflare 側の問題とされる。",
+      "source": "https://x.com/Session_Replay/status/2126610064228126837"
+    },
+    {
+      "title": "Workers 向けヘルパー集 workers-kit",
+      "summary": "キャッシュ、アクセスチェック、レート制限、Webhook 署名、cron、Hono での OpenAPI、R2 の署名付き URL などを、依存ゼロの個別 npm パッケージにまとめたもの。",
+      "source": "https://x.com/r_alx_z/status/2126734156180942970"
+    },
+    {
+      "title": "SAP がサイバー攻撃を受けたと報道",
+      "summary": "欧州最大のソフトウェア企業 SAP がサイバー攻撃を受けたと報じられた。",
+      "source": "https://x.com/TheInsiderPaper/status/2126258107869520002"
+    },
+    {
+      "title": "1Password、11 月のセキュリティインシデントで顧客の Vault は影響なしと説明",
+      "summary": "1Password は、攻撃者がアクセスしたバックエンドから顧客のアカウントパスワードや Secret Key は得られず、Vault への影響はないと説明した。",
+      "source": "https://1password.com/blog/update-on-nov-2026-security-incident"
+    }
+  ]
+}
