@@ -1,0 +1,95 @@
+{
+  "stories": [
+    {
+      "title": "Perl Deploy 公開、Perl アプリや CGI を Cloudflare Workers に 1 コマンドでデプロイ",
+      "main": "https://x.com/yusukebe/status/2126949741770776714",
+      "body": "yusukebe さんが YAPC::Tokyo 2026 の LT で、Perl アプリや CGI スクリプトを Cloudflare Workers に 1 コマンドでデプロイできる Perl Deploy を公開した。Perl 本体を Wasm にした goccy/perl-wasm を Workers で動かし、アプリごとに Dynamic Worker で隔離、ファイルは Durable Objects に保存し、全体は Hono で作られている。CLI が依存モジュールごと送る仕組みで、2001 年に書いた CGI も動くという。",
+      "around": [
+        {
+          "url": "https://x.com/yusukebe/status/2126960783947096489",
+          "name": "Yusuke Wada",
+          "summary": "仕組みの解説: perl-wasm、Dynamic Worker で隔離、Durable Objects にファイル保存、全体は Hono 製"
+        },
+        {
+          "url": "https://x.com/yusukebe/status/2126951022593814981",
+          "name": "Yusuke Wada",
+          "summary": "LT「Perl Deploy」の資料を公開"
+        },
+        {
+          "url": "https://x.com/yusukebe/status/2127076356131561802",
+          "name": "Yusuke Wada",
+          "summary": "Dynamic Workers に切り出した理由はコードの大きさと速度。Mojolicious だけで 2MB ほどある"
+        },
+        {
+          "url": "https://x.com/mimifuwacc/status/2126946965242233338",
+          "name": "mimifuwacc",
+          "summary": "perl-deploy で Perl 製の UUID 発行アプリを公開"
+        },
+        {
+          "url": "https://x.com/__syumai/status/2127068711244972202",
+          "name": "syumai",
+          "summary": "perl-deploy で箱庭諸島が動いた"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code の管理設定のプラグインマーケットプレイス、11月30日から既定で自動更新",
+      "main": "https://x.com/River008647/status/2127155650148848041",
+      "body": "Claude Code 2.1.331 の変更履歴によると、11月30日以降、管理設定の extraKnownMarketplaces に載ったプラグインマーケットプレイスは既定で自動更新される。止めるにはそのエントリに \"autoUpdate\": false を書く。対象は組織やチーム向けの管理設定で、個人の通常インストールは対象外とされている。",
+      "around": [
+        {
+          "url": "https://x.com/kaji_dx/status/2126820939493224953",
+          "name": "梶野尊弘 | 元CTO→業務AX支援で独立",
+          "summary": "更新の前にレビューを挟むなら \"autoUpdate\": false を先に書いておく"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code に TypeScript 7 の LSP をつなぐと、編集後の型エラーだけが届かない",
+      "main": "https://x.com/y_fujisaki/status/2126987032249721162",
+      "body": "Claude Code に TypeScript 7 の LSP をつないだ記録が Zenn に公開された。定義や参照は動くのに、編集した後の型エラーだけが届かなかった。Claude Code は診断が送られてくるのを待ち、TypeScript 7 は聞かれるのを待っていたのが原因だという。",
+      "around": []
+    },
+    {
+      "title": "QuickJS が AI コーディングを試験導入、Temporal や Intl が一気に追加",
+      "main": "https://x.com/__syumai/status/2127075038113493346",
+      "body": "syumai さんが調べたところ、QuickJS プロジェクトは 10 月頃から AI コーディングを試験的に導入しており、Temporal や Intl がまとめて入っている。1 コミットで 7 万行近く追加された例もあり、そのうち CLDR データからの自動生成だけで 23000 行ほどある。",
+      "around": [
+        {
+          "url": "https://x.com/__syumai/status/2127072717677756454",
+          "name": "syumai",
+          "summary": "以前より test262 のカバレッジがかなり上がっている"
+        }
+      ]
+    },
+    {
+      "title": "HonoX と Void、yusukebe さんは「Cloudflare を使うなら Void」",
+      "main": "https://x.com/yusukebe/status/2127143771997638795",
+      "body": "ryoppippi さんが今は HonoX と Void のどちらがおすすめかを尋ね、yusukebe さんが「Cloudflare使うならVoid使ってください！」と答えた。",
+      "around": [
+        {
+          "url": "https://x.com/ryoppippi/status/2127096458163765339",
+          "name": "ryoppippi",
+          "summary": "HonoX と Void のどちらがおすすめか、見た感じ Void の方がよさそうと質問"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "title": "Cloudflare AI Search の課金が 12月1日から始まる",
+      "summary": "AI Search はデータを索引にして該当箇所を Markdown で返す基盤で、埋め込みとリランキングも料金に含まれる。12月1日から課金が始まる。",
+      "source": "https://x.com/HatchSystem/status/2126857749959262239"
+    },
+    {
+      "title": "Google、パッチから自動で攻撃コードを作る AI フレームワーク exploit_agent を確認",
+      "summary": "パッチ前後のコードを比べて修正されたバグを見つけ、エクスプロイトを書いて実行するまでを人手なしで行う。Google は攻撃者が LLM で脆弱性の発見と悪用を完全に自動化したのを初めて確認したとしている。",
+      "source": "https://x.com/aitoolboxguy/status/2127130482206822830"
+    },
+    {
+      "title": "Google アカウントの突然の停止報告が広がる",
+      "summary": "アカウント停止を報告する投稿が拡散し、Tim Sweeney さんが開発者の信頼に関わるとして Google に早急な修正を求めた。",
+      "source": "https://x.com/TimSweeneyEpic/status/2127075055427563708"
+    }
+  ]
+}
