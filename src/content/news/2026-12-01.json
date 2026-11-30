@@ -1,0 +1,137 @@
+{
+  "stories": [
+    {
+      "title": "Claude Code 2.1.333 リリース、/code-review がリポジトリの REVIEW.md に従うように",
+      "main": "https://x.com/ClaudeCodeLog/status/2127534925863600406",
+      "body": "Claude Code 2.1.333 が公開された。ローカルの /code-review が、デフォルトブランチのルートにある REVIEW.md に従ってレビューするようになり、ワークフローでは実行中のエージェントを 1 つだけ止めて残りを続けられるようになった。Gateway の 429 には利用上限到達を示す error.details.error_code: spend_limit_reached が付く。git status が極端に遅いときに最初のプロンプトやサブエージェントが最大 10 分待っていた問題も、30 秒で先に進むよう修正された。",
+      "around": [
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2127534940904390656",
+          "name": "Claude Code Changelog",
+          "summary": "変更履歴の全文。Linux でビルド中にメモリが数 GB 増え CPU が 100% に張り付く問題なども修正"
+        },
+        {
+          "url": "https://x.com/issoh_co_jp/status/2127530984148979970",
+          "name": "システム開発・生成AI・クラウド ／ 株式会社一創（issoh）",
+          "summary": "REVIEW.md 対応はレビュー基準を共有するチームに関係する変更"
+        },
+        {
+          "url": "https://x.com/YasuYasu_onFire/status/2127539725799956901",
+          "name": "ヤスヤスオンファイヤー",
+          "summary": "レビュー観点をファイルに置いておけるのは地味だが効きそう"
+        }
+      ]
+    },
+    {
+      "title": "Workers の fetch が redirect: \"error\" に対応、リダイレクト先へ鍵を送らずに失敗させられる",
+      "main": "https://x.com/CFchangelog/status/2127538367491686833",
+      "body": "Cloudflare Workers の fetch() と Request で redirect: \"error\" が使えるようになった。301、302、303、307、308 の応答を受けると転送先に接続せず TypeError で失敗し、304 などは通常どおり返る。互換日付 2026-12-22 以降で有効になり、それより前は fetch_redirect_error フラグで有効にする。URL を渡しただけの fetch() の既定は follow のまま。",
+      "around": [
+        {
+          "url": "https://x.com/multilayer/status/2127216763012284580",
+          "name": "multilayer",
+          "summary": "OAuth のトークン交換や API キー付きリクエスト、検証済み URL からのリダイレクトを使った SSRF 対策を想定した変更と解説"
+        },
+        {
+          "url": "https://x.com/marcos_placona/status/2127333820827607418",
+          "name": "Marcos Placona",
+          "summary": "別ホストへのリダイレクトで Authorization は落ちるが X-API-Key と Cookie は送られることを wrangler dev で確認。wrangler 4.169.1 はローカルでこのフラグを受け付けなかった"
+        },
+        {
+          "url": "https://x.com/8zero7/status/2127376237043605886",
+          "name": "8zero7",
+          "summary": "トークン交換、署名付き webhook、SSRF 対策に使える"
+        }
+      ]
+    },
+    {
+      "title": "Claude Security プラグインが GitHub Actions で動くように、PR の脆弱性を見てマージも止められる",
+      "main": "https://x.com/ClaudeDevs/status/2127487260300079139",
+      "body": "Anthropic が、Claude Code 向けの Claude Security プラグインを GitHub Action として実行できるようにした。プルリクエストを脆弱性の観点でレビューし、コミットできる修正案を出し、マージを止めることもできる。スキャナーの検出結果の振り分けや攻撃対象領域の削減、スキャンのライブ表示にも対応する。",
+      "around": [
+        {
+          "url": "https://x.com/ai_oriens/status/2127526837291274710",
+          "name": "ORIENS - AI News",
+          "summary": "必須チェックにすれば重大な欠陥でマージを止められる。書き込める全員を信頼できるリポジトリだけで使うよう警告されている"
+        },
+        {
+          "url": "https://x.com/chrisrohlf/status/2127537667826999775",
+          "name": "chrisrohlf",
+          "summary": "Claude Security がコードの攻撃対象領域を減らせるようになった"
+        }
+      ]
+    },
+    {
+      "title": "Cursor が Grok Build に改称、デスクトップアプリを作り直し",
+      "main": "https://x.com/build/status/2127470300136964424",
+      "body": "Cursor が Grok Build に名前を変え、アプリを一から書き直した。3〜10 倍速く、メモリの使用量も減ったとしている。これまでの Grok Build（ターミナル版）は Grok Build TUI として続き、Cursor のエージェントハーネスで動く。",
+      "around": [
+        {
+          "url": "https://x.com/GrokInsider/status/2127493149593342381",
+          "name": "Puck",
+          "summary": "IDE、クラウドエージェント、他社モデルはこれまでどおり使え、旧 Cursor のプランも有効。12月7日からは @Cursor ではなく @Build でタグ付けする"
+        },
+        {
+          "url": "https://x.com/Torrezzzes/status/2127512408839111024",
+          "name": "Torres /Coding with AI",
+          "summary": "Agents Window が書き直され、オープンベータで 3 倍反応が速くなった"
+        },
+        {
+          "url": "https://x.com/hs48games/status/2127536257765163189",
+          "name": "HS48Games",
+          "summary": "Grok は一般向けチャット、Grok Build は開発者・企業向けのコーディングアプリという整理"
+        }
+      ]
+    },
+    {
+      "title": "Durable Objects で動く Linux に SSH で入れるように",
+      "main": "https://x.com/southpolesteve/status/2127432702827561228",
+      "body": "Steve Faulkner さんが、unkernel で Durable Object の中に動かした Linux を Cloudflare の TCP Workers につなぎ、ssh で入れるようにした。DO は SSH 鍵ごとに分かれ、ファイルシステムは SQLite に保存されてハイバネーションをまたいで残る。ゲストは RAM 64 MB・ディスク 128 MB で、ホスト側の JS で動く Pi Durable をゲスト内の agent コマンドとして呼べ、秘密情報やモデルは VM に入らない。",
+      "around": [
+        {
+          "url": "https://x.com/_pi0_/status/2127396336681263120",
+          "name": "Pooya Parsa",
+          "summary": "unkernel が k8s のカーネルオプションに対応し、k8s のノードとして動くようになった"
+        },
+        {
+          "url": "https://x.com/reid/status/2127454719442641121",
+          "name": "Reid Burke",
+          "summary": "unkernel と Durable Objects の組み合わせを紹介"
+        }
+      ]
+    },
+    {
+      "title": "Oxfmt が Astro ファイルの整形に対応",
+      "main": "https://x.com/voidzerodev/status/2127372497230155991",
+      "body": "VoidZero によると、Oxfmt で Astro のファイルを整形できるようになった。Astro のコンパイラを依存に入れ、設定で astro: true にすれば使える。Vite+ でも単体の oxfmt でも動く。",
+      "around": []
+    }
+  ],
+  "quick": [
+    {
+      "title": "Vitest の非公式プール vitest-pool-fastforks",
+      "summary": "既定のプールを置き換える実験的なプールで、実プロジェクト 6 件で最大 2.3 倍速くなったという。",
+      "source": "https://x.com/yusuktan/status/2127539671991501185"
+    },
+    {
+      "title": "Claude Sonnet 4.5 が Claude API で提供終了",
+      "summary": "claude-sonnet-4-5 と claude-sonnet-4-5-20250929 はどちらもエラーを返すようになり、移行先として Sonnet 5.5 が勧められている。",
+      "source": "https://x.com/MikoReports/status/2127507720823840844"
+    },
+    {
+      "title": "React Router v8.5.3 リリース",
+      "summary": "25 件のパッチ修正と、onError の報告を含む unstable な RSC まわりの修正 3 件。",
+      "source": "https://x.com/ReactRouter/status/2127467375515623848"
+    },
+    {
+      "title": "偽の Claude Code スキルで Windows を狙う TrojanPony",
+      "summary": "GitHub 上の偽スキルが MopsStealer を仕込む手口で、7 月から続き、11 月 26 日時点で 487 リポジトリと 413 フォークが該当した。",
+      "source": "https://x.com/threatcluster/status/2127155045888049253"
+    },
+    {
+      "title": "Claude Code Projects のベータが Team と Enterprise に拡大",
+      "summary": "組織のオーナーが Organization settings の Projects で Project coordinator を有効にすると使える。",
+      "source": "https://x.com/ClaudeDevs/status/2127508383783903626"
+    }
+  ]
+}
