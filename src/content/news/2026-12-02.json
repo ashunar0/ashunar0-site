@@ -1,0 +1,96 @@
+{
+  "stories": [
+    {
+      "title": "Claude Code 2.1.334 リリース、/model に検索ボックス、REVIEW.md はフォルダ単位でも効くように",
+      "main": "https://x.com/ClaudeCodeLog/status/2127893013254844850",
+      "body": "Claude Code 2.1.334 が出た。フラグの変更が 30、CLI の変更が 283 で、/model はモデルが 25 を超えると名前と ID で絞り込める検索ボックスが出る。/code-review のローカルレビューは、変更のあるフォルダより上に置いた REVIEW.md にも従うようになり、thinking をオフにできないモデルで失敗したリクエストは設定を外して送り直すようになった。",
+      "around": [
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2127893026777284712",
+          "name": "Claude Code Changelog",
+          "summary": "CLI の変更点の一覧。Arm 版 Windows の /desktop、/config の Auto-compact 設定、worktree が違うブランチから始まる不具合の修正など"
+        }
+      ]
+    },
+    {
+      "title": "Claude の Dispatch が 12月7日から段階的に終了",
+      "main": "https://x.com/oikon48/status/2127599064091144553",
+      "body": "Claude の computer use 機能 Dispatch が終了する。利用者へのメールによると 12月7日から段階的に止まり、止まる 7 日前に Dispatch 内にバナーが出る。代わりとして、スマホから Claude に話しかけて、起動中でつながっている PC のファイルを扱える新しい projects（ベータ、Pro・Max・Ultra に順次）が案内されている。",
+      "around": []
+    },
+    {
+      "title": "workerd の README が「Self-hosted distributed Durable Objects」に",
+      "main": "https://x.com/R0u9h/status/2127737185889902747",
+      "body": "Cloudflare Workers のランタイム workerd の README の文言が「workerd: Self-hosted distributed Durable Objects.」に変わった。Cloudflare の CLI である cf には `cf durable-objects export` を足す PR も出てきた。投稿者は「DO がついに Workers を超えて primitive になるのか」と書いている。",
+      "around": [
+        {
+          "url": "https://x.com/R0u9h/status/2127733318468702214",
+          "name": "LaPh",
+          "summary": "cf CLI に cf durable-objects export が出てきた"
+        }
+      ]
+    },
+    {
+      "title": "Laravel Rust 発表、Laravel PHP の 18 倍のスループット",
+      "main": "https://x.com/laravel/status/2127832722509107467",
+      "body": "Laravel が、Taylor Otwell さんによる新しいオープンソースのフレームワーク Laravel Rust を発表した。ルーティング、モデル、キュー、メール、認証などを備え、1 つのバイナリにコンパイルされる。samwhoo さんのベンチマークでは Laravel PHP の 18 倍のスループットが出た。",
+      "around": [
+        {
+          "url": "https://x.com/laravel/status/2127835529156719011",
+          "name": "Laravel",
+          "summary": "Laravel Rust の紹介とベンチマークの記事"
+        },
+        {
+          "url": "https://x.com/dabernathy89/status/2127836464146944401",
+          "name": "Daniel Abernathy",
+          "summary": "Laravel Rust のアプリを Atoms PHP で Cloudflare の Durable Objects にデプロイして動かしたデモ"
+        },
+        {
+          "url": "https://x.com/saltyAom/status/2127870255733301284",
+          "name": "SaltyAom",
+          "summary": "同じ設計と API のまま別の言語へ移すのは良くない、Elysia は TypeScript の問題を解くための設計だから Rust にそのまま移すとひどくなる"
+        }
+      ]
+    },
+    {
+      "title": "Workers と Durable Objects の障害をわざと起こすテストライブラリ Cloudflake",
+      "main": "https://x.com/PelleB/status/2127750689241682339",
+      "body": "Cloudflare Workers と Durable Objects 向けのオープンソースのテストライブラリ Cloudflake が公開された。キューのメッセージの二重配信、リクエストの再試行や順序の入れ替わり、リクエスト途中の Durable Object の退避を、シードを元にわざと起こすので、見つかったバグはそのまま再現できる。失敗するシードを見つけると原因の 1 つの障害まで絞り込み、ガードを戻すと 1,000 通りのスケジュールがすべて通る例が示されている。",
+      "around": []
+    },
+    {
+      "title": "ViteConf Advent Calendar が始まり、初日は Evan You さんの基調講演",
+      "main": "https://x.com/voidzerodev/status/2127877906114216348",
+      "body": "VoidZero が、クリスマスまで毎日 ViteConf 2026 の講演を 1 本ずつ公開する ViteConf Advent Calendar を始めた。初日は Evan You さんのオープニング基調講演「Developer Tooling in the Agentic Era」。",
+      "around": [
+        {
+          "url": "https://x.com/voidzerodev/status/2127730109989654831",
+          "name": "VoidZero",
+          "summary": "11月のまとめ。tsrs による Oxlint と Vite+ の型を使う lint（最大 98 倍速）、Vite 8.4、Oxfmt の Vue・Angular 対応、Vite Ecosystem Fund の 30.1 万ドル"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "title": "Workers の Temporal API、互換日付 2026-12-01 以降で既定で有効に",
+      "summary": "compatibility date を 2026-12-01 以降にすると Temporal が使える。それより前の日付では temporal の compatibility flag を足す。",
+      "source": "https://developers.cloudflare.com/changelog/post/2026-12-01-temporal-api/"
+    },
+    {
+      "title": "Hono Advent Calendar 2026 が始まる",
+      "summary": "1 日目は Kanon さんの「Next.jsにおけるHonoを活用した認証設計に関する一考察」。",
+      "source": "https://x.com/ysknsid25/status/2127735965456495016"
+    },
+    {
+      "title": "Claude を信頼できる発行者にするプラグインの自動接続が Team と Enterprise で一般提供",
+      "summary": "対応したプラグインは、チームのメンバーが Claude にログインしたときに自動で接続される。",
+      "source": "https://x.com/ClaudeDevs/status/2127839008151736748"
+    },
+    {
+      "title": "Workers API とダッシュボードの Workers 設定で一時的な障害",
+      "summary": "12月2日 5:20 ごろ（日本時間）から約 10 分、Workers API とダッシュボードの Workers 設定が正しく動かなかった。本番で動いている Workers には影響なしとされ、解消済み。",
+      "source": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy"
+    }
+  ]
+}
