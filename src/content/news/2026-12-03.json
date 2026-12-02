@@ -1,0 +1,123 @@
+{
+  "stories": [
+    {
+      "title": "workerd と celld の最初のリリースが翌日に出ると Ryan Dahl さんが予告",
+      "main": "https://x.com/rough__sea/status/2128181822370852877",
+      "body": "Ryan Dahl さんが「workerd 🤝 celld first release tomorrow」と投稿し、workerd と celld を組み合わせた最初のリリースが翌日に出ると予告した。Hugo Pinheiro さんは、celld を workerd にマージする作業がほぼ終わっていると触れている。",
+      "around": [
+        {
+          "url": "https://x.com/KintaCollective/status/2128262504270762443",
+          "name": "Hugo Pinheiro",
+          "summary": "celld を workerd にマージする作業はほぼ完了していると言及"
+        }
+      ]
+    },
+    {
+      "title": "Varlock が Cloudflare に参加、環境変数とシークレットにスキーマ検証",
+      "main": "https://x.com/Cloudflare/status/2128130840349606019",
+      "body": "環境変数のスキーマ検証とセキュリティガードレールを提供する OSS の Varlock が Cloudflare に加わった。Varlock は MIT ライセンスのままベンダー中立で続き、ホスト型 Varlock サービスに向けていた作業は Cloudflare Secrets Store などプラットフォーム側のシークレット処理に振り向けられる。Git に入れる .env.schema に型や必須などのルールを書く仕組み。",
+      "around": [
+        {
+          "url": "https://x.com/irvinebroque/status/2128142500045230441",
+          "name": "Brendan Irvine-Broque",
+          "summary": "Varlock を歓迎し、.env.schema を試してほしいと呼びかけ"
+        },
+        {
+          "url": "https://x.com/TweetThreatNews/status/2128196553818910971",
+          "name": "Cybersecurity News Everyday",
+          "summary": "Varlock は MIT・ベンダー中立のまま、ホスト型の作業は Secrets Store へ"
+        },
+        {
+          "url": "https://x.com/DontFreakPanic/status/2128142227314794778",
+          "name": "DontFreakPanic",
+          "summary": ".env.example の代わりに .env.schema にルールを書く仕組みを日本語で解説"
+        }
+      ]
+    },
+    {
+      "title": "R2 にアカウント単位の帯域上限 100 Gbps が既定で設定",
+      "main": "https://x.com/CFchangelog/status/2128210326999142629",
+      "body": "R2 に既定の帯域上限 100 Gbps が入り、アップロードとダウンロードは別々に数えられる。上限を超えると R2 はスロットリングし、処理中のリクエストは続くが、新しいリクエストは 429 Too Many Requests になることがある。自分の上限は R2 Metrics のページで確認でき、上限が高いアカウントもある。",
+      "around": [
+        {
+          "url": "https://x.com/8zero7/status/2128261294142681182",
+          "name": "8zero7",
+          "summary": "超過時はスロットリングで新規リクエストに 429、上限は R2 Metrics で確認"
+        },
+        {
+          "url": "https://x.com/nicolasipp/status/2127893235150258309",
+          "name": "Nicolas",
+          "summary": "上限はバケットではなくアカウント単位なので、バックアップがダウンロードの帯域を食うと指摘"
+        }
+      ]
+    },
+    {
+      "title": "Laravel Rust の翌日に Laravel Go が登場",
+      "main": "https://x.com/taylorotwell/status/2128192852501156197",
+      "body": "Taylor Otwell さんが Laravel Rust と並行して作った Laravel Go を公開した。ルーティング、データベース、バリデーション、キュー、durable workflows まで Laravel Rust と同等の機能を持ちつつ、Go らしい書き方を保つ。新しいアプリにはコーディングエージェント向けの agent skills が入っている。",
+      "around": [
+        {
+          "url": "https://x.com/Creator_Toolbox/status/2128202053784875138",
+          "name": "Creators Toolbox",
+          "summary": "Laravel Go の最初のベータ。認証やメールも含み、agent skills を同梱"
+        },
+        {
+          "url": "https://x.com/ainsleydev/status/2128244407467921646",
+          "name": "Ainsley Clark",
+          "summary": "100 行の取得で database/sql 182µs に対し Laravel Go は 483µs、約 2.6 倍と計測"
+        }
+      ]
+    },
+    {
+      "title": "Rolldown v1.4.0、Native MagicString が既定で有効に",
+      "main": "https://x.com/unsafemut/status/2128132080811033011",
+      "body": "Rolldown v1.4.0 で Native MagicString が既定で有効になり、experimental.nativeMagicString オプションは削除された。重いモジュールを最初に使われたときだけ実行する import defer の実験的サポートも入った。いくつか破壊的変更を含むマイナーリリース。",
+      "around": [
+        {
+          "url": "https://x.com/unsafemut/status/2128132221433495732",
+          "name": "Jerry Zhao",
+          "summary": "破壊的変更があるので、アップグレード前にリリースノートを読むよう案内"
+        }
+      ]
+    },
+    {
+      "title": "Claude Managed Agents が Amazon Bedrock でパブリックプレビュー",
+      "main": "https://x.com/ClaudeDevs/status/2128168040353407364",
+      "body": "Claude Managed Agents が Amazon Bedrock でパブリックプレビューになった。エージェントは AWS の IAM ポリシーや監査ログの下で動き、bash やファイル編集などの組み込みツールは自分の AWS アカウント内で実行される。AgentCore Runtime ではセッションごとにコンテナが分かれ、MCP ツールには AgentCore Gateway 経由で接続する。",
+      "around": [
+        {
+          "url": "https://x.com/ClaudeDevs/status/2128168042542862449",
+          "name": "ClaudeDevs",
+          "summary": "Bedrock では AWS が運用し、セッションごとに専用コンテナ、MCP は AgentCore Gateway 経由"
+        },
+        {
+          "url": "https://x.com/oikon48/status/2128256246562381834",
+          "name": "Oikon | Claude Code本出しました",
+          "summary": "Managed Agents が Bedrock 上で使えるようになった点を日本語でまとめ"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "title": "ViteConf Advent Calendar 2 日目は Void のトーク",
+      "summary": "Christoph Nakazawa さんの「Void: one package to build, deploy and share apps」が公開された。",
+      "source": "https://x.com/voidzerodev/status/2128173377449824337"
+    },
+    {
+      "title": "GitHub で Actions などが数時間不調、すでに復旧",
+      "summary": "Actions、Webhooks、通知、Issues、Pull Requests などが劣化し、その後解決した。障害中の一部のワークフロー起動イベントは処理されておらず、再実行が必要な場合がある。",
+      "source": "https://x.com/githubstatus/status/2128225523889266952"
+    },
+    {
+      "title": "React2Shell を突いた React2Keys で 5 万件超の認証情報が流出",
+      "summary": "CloudSEK によると、CVE-2025-55182 を使った自動化キャンペーンで 19,000 以上のホスト、400 以上の組織から 50,000 件超の鍵が盗まれた。パッチ適用に加えて秘密情報のローテーションが必要。",
+      "source": "https://x.com/liudw645/status/2128226417015980322"
+    },
+    {
+      "title": "Hono の Method Not Allowed Middleware を読む記事",
+      "summary": "Hono Advent Calendar 2026 の記事。yusukebe さんは、Method Not Allowed はまずアプリ側の責任で、ルーターはマッチしたメソッドとパスしか知らないため app を囲むミドルウェアになっていると補足した。",
+      "source": "https://x.com/yusukebe/status/2128013683142054349"
+    }
+  ]
+}
