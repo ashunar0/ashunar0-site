@@ -1,0 +1,107 @@
+{
+  "stories": [
+    {
+      "title": "workerd cluster の最初のリリース、セルフホストで分散 Durable Objects",
+      "main": "https://x.com/rough__sea/status/2128595804424372333",
+      "body": "Ryan Dahl さんが workerd cluster の最初のリリースを公開。複数の workerd プロセスを 1 つのオブジェクトストレージのバケット（R2、S3、GCS）に向けるとクラスタになり、セルフホストで分散 Durable Objects を動かせる。celld と違い Workers 本番と同じランタイムで、point-in-time recovery などはまだ未対応の実験的リリースのため、本番利用はまだ避けるよう呼びかけている。",
+      "around": [
+        {
+          "url": "https://x.com/CloudflareDev/status/2128601536767152188",
+          "name": "Cloudflare Developers",
+          "summary": "workerd に実験的なバケット型 DO クラスタリング、wrangler.json の直接サポート、公式 cloudflare/workerd Docker イメージが入った"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare で新しくサイトを作るなら Pages ではなく Workers を",
+      "main": "https://x.com/yusukebe/status/2128401847438471502",
+      "body": "yusukebe さんが、新しく Web サイトを作るときは Pages ではなく Workers を使うよう呼びかけた。Pages は非推奨ではないが今後新機能は追加されず、Pages でできることは Workers でできるという。あわせて、3,000 を超える Cloudflare の API を 1 つの cf コマンドで操作でき、出力が JSON で AI エージェント向けの「cf CLI」も勧めている。",
+      "around": [
+        {
+          "url": "https://x.com/yusukebe/status/2128419831762592166",
+          "name": "Yusuke Wada",
+          "summary": "Workers プロジェクトで「cf CLI を使って」と言えばエージェントが使ってくれる"
+        },
+        {
+          "url": "https://x.com/zaru/status/2128446139565511096",
+          "name": "zaru",
+          "summary": "cf CLI は複数アカウントをディレクトリ単位で自動で切り替えられて便利"
+        }
+      ]
+    },
+    {
+      "title": "SolidStart が引退、バージョン 3 は出さない",
+      "main": "https://x.com/voidzerodev/status/2128518836341105099",
+      "body": "ViteConf Advent Calendar の 3 日目で、SolidStart を意図的に引退させ、バージョン 3 は出さないと告知された。その理由は Ryan Carniato さんのトーク「The Metaframework is Dead, Long Live the Metaframework」で説明されている。",
+      "around": []
+    },
+    {
+      "title": "Claude Code 2.1.336、ステータスラインに自動 compaction までの残量",
+      "main": "https://x.com/ClaudeCodeLog/status/2128589409763164611",
+      "body": "Claude Code 2.1.336 がリリースされ、フラグ変更 43、CLI 変更 182、システムプロンプト変更 1。ステータスラインが auto-compact ウィンドウに対するコンテキスト使用率と残りを示すようになり、Enterprise Admin Console で保存した hooks や設定が Claude Code に適用されるようになった。数千行を変える編集でのフリーズや、git が遅いフォルダで subagent や /clear が 30 秒待つ問題なども直っている。",
+      "around": [
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2128589424736731315",
+          "name": "Claude Code Changelog",
+          "summary": "2.1.336 の changelog 全文。自動 compaction を諦めたときの表示や /help のコマンド検索も追加"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare が完全ポスト量子化の期限を 2029 年から 2027 年に前倒し",
+      "main": "https://x.com/Cloudflare/status/2128465067951665343",
+      "body": "Cloudflare は、AI で加速した研究によりポスト量子暗号への移行がより急を要するとして、完全ポスト量子化の期限を 2029 年から 2027 年に早めた。これに先立ち、Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI、Oracle の 8 社が、NIST の PQC 標準への移行を促す米国政府の指針を支持する共同声明を出している。",
+      "around": [
+        {
+          "url": "https://x.com/Cloudflare/status/2128331729010115041",
+          "name": "Cloudflare",
+          "summary": "8 社によるポスト量子暗号移行の共同声明"
+        },
+        {
+          "url": "https://x.com/cramforce/status/2128576813899354540",
+          "name": "Malte Ubl",
+          "summary": "Vercel のドメインはすでにポスト量子 TLS が既定で、利用者側の対応はほぼ不要"
+        },
+        {
+          "url": "https://x.com/rauchg/status/2128588951602811012",
+          "name": "Guillermo Rauch",
+          "summary": "Web・データ・認証・暗号資産への影響をまとめたガイドと、ポスト量子対応度を調べるツールを公開"
+        }
+      ]
+    },
+    {
+      "title": "vite-plus v1.9.0、vp run に実験的なリモートキャッシュ",
+      "main": "https://x.com/fengmk2/status/2128345745606746381",
+      "body": "vite-plus v1.9.0 が出た。vp run に実験的なリモートキャッシュが入り、CI ジョブが実行済みのタスクを再生できる。vp test のシェル補完も追加され、Vite 8.4、Rolldown 1.3、Oxlint 1.96 に対応。キャッシュされるタスクに渡る環境変数は既定で少なくなった。",
+      "around": [
+        {
+          "url": "https://x.com/_TK_YM_/status/2128371216897696023",
+          "name": "TKYM",
+          "summary": "v1.9.0 の変更点を日本語でまとめた投稿"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "title": "Kent C. Dodds さんが 120 万行のアプリを Remix から TanStack Start へ移行",
+      "summary": "tannerlinsley さんと一緒に、120 万行のアプリ Kody を Remix から TanStack Start に移した。",
+      "source": "https://x.com/kentcdodds/status/2128560210176541123"
+    },
+    {
+      "title": "Anthropic の Terraform プロバイダがパブリックベータ",
+      "summary": "Claude Managed Agents、ワークスペース、メンバーをコードで定義し、terraform plan で変更をレビューできる。",
+      "source": "https://x.com/ClaudeDevs/status/2128621163396088106"
+    },
+    {
+      "title": "PlanetScale Postgres の読み取りレプリカを書き込み可能なブランチに切り離せるように",
+      "summary": "専用の読み取りレプリカを detach すると書き込み可能なブランチになり、別リージョンへの移動やワークロードの分離に使える。",
+      "source": "https://x.com/PlanetScale/status/2128551403295850987"
+    },
+    {
+      "title": "Cloudflare AI Gateway がマルチプロバイダのルーティングに対応",
+      "summary": "同じモデルを提供する任意のプロバイダにリクエストを振り分けられ、プロバイダの順番指定や価格順の並べ替えができる。",
+      "source": "https://x.com/CFchangelog/status/2128602840616874047"
+    }
+  ]
+}
