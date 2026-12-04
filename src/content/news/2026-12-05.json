@@ -1,0 +1,107 @@
+{
+  "stories": [
+    {
+      "title": "TypeScript 7.1 RC 公開、ビルド 25% 高速化とメモリ 25% 削減",
+      "main": "https://x.com/typescript/status/2128929835808661922",
+      "body": "TypeScript チームが TypeScript 7.1 RC を公開した。7.1 では新しい API、content mappers、新しい JS 機能が入り、プロジェクトのビルドが 25% 速く、メモリ使用量は 25% 少なくなるとしている。",
+      "around": [
+        {
+          "url": "https://x.com/colinhacks/status/2128927577222136299",
+          "name": "colinhacks",
+          "summary": "TypeScript 7.1 RC の公開を紹介し、Reylo 1.0 RC も近く出すと予告"
+        }
+      ]
+    },
+    {
+      "title": "SQLite バックエンドの Durable Objects、書き込みレイテンシが大幅短縮",
+      "main": "https://x.com/ashleypeacock/status/2128571065433542783",
+      "body": "SQLite バックエンドの Durable Objects で、書き込みレイテンシが 16.2ms から 2.2ms に下がる改善が 8 つのデータセンターで入った。今後数週間から数か月かけて変更を順次展開し、完了後は世界中でこの水準になる見込み。翌日、実際の改善後の値は 1.3ms に落ち着いたと追記された。",
+      "around": [
+        {
+          "url": "https://x.com/ashleypeacock/status/2128908196513288447",
+          "name": "Ashley Peacock",
+          "summary": "実際の改善後のレイテンシは 1.3ms に落ち着いたと訂正"
+        },
+        {
+          "url": "https://x.com/R0u9h/status/2128747841770360868",
+          "name": "LaPh",
+          "summary": "世界中でこの水準になるなら毎回 DO に書く設計も気軽にできそうと反応"
+        }
+      ]
+    },
+    {
+      "title": "Rolldown に実験的な永続キャッシュ、Vite のビルドが 3.2 倍速に",
+      "main": "https://x.com/andrewang/status/2128820998908915781",
+      "body": "Rolldown に実験的な永続キャッシュが入った。約 4.6 万モジュール（client + SSR ビルド）の大規模アプリで、キャッシュが温まった状態の Vite ビルドが 141 秒から 44 秒になり、3.2 倍速くなった。Rolldown 1.4.0 に実験的オプションとして入っており、Vite 向けの実験版も近く出る予定。",
+      "around": [
+        {
+          "url": "https://x.com/boshen_c/status/2128831240925335792",
+          "name": "Boshen",
+          "summary": "Rolldown の永続キャッシュは近く Vite にも来ると紹介"
+        },
+        {
+          "url": "https://x.com/voidzerodev/status/2128823747641790613",
+          "name": "VoidZero",
+          "summary": "ビルド時間を改善する永続キャッシュを Vite 向けにも導入すると告知"
+        }
+      ]
+    },
+    {
+      "title": "Void SDK に OG 画像生成、本番は Browser Run で実ブラウザ描画",
+      "main": "https://x.com/voidzerodev/status/2128911318186946925",
+      "body": "Void SDK に OG 画像の生成機能が入った。HTML か JSX で書き、CSS やフォントは自分で持ち込める。本番では Browser Run を使って実際のブラウザでレンダリングされる。",
+      "around": [
+        {
+          "url": "https://x.com/yusukebe/status/2128654464685093284",
+          "name": "Yusuke Wada",
+          "summary": "12 月 12 日の Zennfes Autumn 2026 で Void について話すと告知"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code 2.1.337、プラグインの一発インストールとスキルのバックグラウンド実行",
+      "main": "https://x.com/ClaudeCodeLog/status/2128938020690645469",
+      "body": "Claude Code 2.1.337 がリリースされた。フラグ変更 30、CLI 変更 120。ターミナルの /plugin install が git@、https://、owner/repo を受け付けて 1 ステップでインストールと有効化ができるようになり、Desktop・クラウド・Remote Control ではスキルをバックグラウンドで実行できるようになった。",
+      "around": [
+        {
+          "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+          "name": "ClaudeDevs",
+          "summary": "デスクトップアプリで Claude が CLAUDE.md を下書きし、memory や settings.json と一緒にアプリ内で編集できるように"
+        },
+        {
+          "url": "https://x.com/ClaudeDevs/status/2128934720297992587",
+          "name": "ClaudeDevs",
+          "summary": "/goal が未達の理由を示すカードと、実行中のサブエージェントへのメッセージ送信が追加"
+        }
+      ]
+    },
+    {
+      "title": "Valibot v1.6 公開、型チェックとオブジェクト検証が高速化",
+      "main": "https://x.com/FabianHiller/status/2128929146449633404",
+      "body": "Valibot v1.6 が公開された。TypeScript の型チェックとオブジェクトの検証が速くなり、新しい trimmed アクションが追加された。uuid、isbn、base64、ip の検証もより厳しくなった。",
+      "around": []
+    }
+  ],
+  "quick": [
+    {
+      "title": "Cloudflare Stream のイベントを Queues で購読可能に",
+      "summary": "動画の状態、字幕、ライブ入力のイベントを Webhook の代わりに Queues 経由で Workers や HTTP コンシューマに送れるようになった。",
+      "source": "https://x.com/CFchangelog/status/2128927508447810001"
+    },
+    {
+      "title": "Chrome、P-256 の CA を 2027 年 3 月 15 日から信頼しなくなる",
+      "summary": "ECDSA P-256 鍵の CA にチェーンするサイトは、期限以降 Chrome で全画面の警告が出る。理由は耐量子への移行で、Merkle Tree Certificates も来年早々にサポートする。",
+      "source": "https://x.com/sysxplore/status/2128745692919165161"
+    },
+    {
+      "title": "Workers でも静的ファイルの配信は完全無料",
+      "summary": "新規サイトは Pages ではなく Workers を使うよう勧めた投稿の補足として、yusukebe さんが Workers でも静的ファイル配信は完全に無料だと説明した。",
+      "source": "https://x.com/yusukebe/status/2128663038085755357"
+    },
+    {
+      "title": "ViteConf Advent Calendar 4 日目は Nuxt",
+      "summary": "Nuxt の dev server が 50ms 未満で立ち上がるようになり、Nuxt 5 も近く出る見込み。danielcroe さんの「building a composable framework (nuxt 4.6 & vite)」が公開された。",
+      "source": "https://x.com/voidzerodev/status/2128958506719932451"
+    }
+  ]
+}
