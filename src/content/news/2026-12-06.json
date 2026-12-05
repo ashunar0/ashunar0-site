@@ -1,0 +1,95 @@
+{
+  "stories": [
+    {
+      "title": "Void に Workflows が追加、複数ステップの処理を永続バックグラウンドジョブで実行",
+      "main": "https://x.com/voidzerodev/status/2129132962159427721",
+      "body": "VoidZero が Void に Workflows を追加した。アプリ内に複数ステップの処理を定義し、永続的なバックグラウンドジョブとして実行できる。入力の型付けと自動バインディングを備え、各ステップは個別にリトライやスリープができる。",
+      "around": []
+    },
+    {
+      "title": "Anthropic と OpenAI が暗号技術の弱点について共同声明、自社のポスト量子暗号移行を前倒し",
+      "main": "https://x.com/AnthropicAI/status/2129264898932899987",
+      "body": "Anthropic と OpenAI が、未公開モデルのテスト中にインターネットを守る暗号の一部に弱点を見つけたとして共同声明を出した。両社は自社システムのポスト量子暗号への移行を 2027 年前半に前倒しし、発見内容へのアクセスを制限して手法や詳細は公開しない。モデルが新しい攻撃を手助けしないよう、セーフガードも強化する。",
+      "around": [
+        {
+          "url": "https://x.com/oikon48/status/2129266468206583932",
+          "name": "Oikon | Claude Code本出しました",
+          "summary": "声明のポイントを整理: 移行の 2027 年前半への前倒し、発見内容の非公開、セーフガード強化"
+        },
+        {
+          "url": "https://x.com/mattn_jp/status/2129278486720430332",
+          "name": "mattn",
+          "summary": "John D. Cook 氏が「暗号が破られた」噂を整理した記事を紹介。256 ビット楕円曲線の強度が約 85 ビットに下がるという未確認の話で、RSA には影響なしとされる"
+        }
+      ]
+    },
+    {
+      "title": "Workers の JS バンドルを 1 ファイルから分割する方式を実験中",
+      "main": "https://x.com/southpolesteve/status/2129325009298473395",
+      "body": "Steve Faulkner さんが、Cloudflare Workers 向けの JS のバンドル方法を実験していると投稿した。今は Worker 全体を 1 つの大きなファイルにまとめているため、小さな編集でも全体が変わり、デプロイをまたいだキャッシュや新しいモジュールレジストリでのモジュール最適化ができないという。",
+      "around": [
+        {
+          "url": "https://x.com/southpolesteve/status/2129342015011766446",
+          "name": "Steve Faulkner",
+          "summary": "ブラウザ向けバンドルの話ではなく、workerd 向けにサーバー側の Worker コードをどうチャンク分割するか、その読み込み性能の話だと補足"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare AI Gateway が支出とモデルアクセスを制御するポリシーに対応",
+      "main": "https://x.com/CFchangelog/status/2129304957484724699",
+      "body": "Cloudflare の AI Gateway で、支出とモデルへのアクセスを制御するポリシーが使えるようになった。IdP のグループ単位で高価なモデルをブロックしたり、チームごとに予算の上限を設けたりできる。",
+      "around": []
+    },
+    {
+      "title": "Cloudflare に 2FA デバイス紛失時の Recovery center",
+      "main": "https://x.com/CFchangelog/status/2129116269836390602",
+      "body": "Cloudflare に、2FA のデバイスをなくしたときにアクセスを取り戻すための専用の Recovery center ができた。請求情報で所有者であることを確認すれば、サポートを待たずに 2FA を外せる。",
+      "around": []
+    },
+    {
+      "title": "会津大学で Cloudflare Workers Tech Talks in Fukushima",
+      "main": "https://x.com/yusukebe/status/2129171190241751378",
+      "body": "会津大学で Cloudflare Workers Tech Talks in Fukushima が開かれた。yusukebe さんは「Perl Deployの仕組み」を発表して資料を公開し、Void のベストプラクティス「Void Kit」の発表もあった。",
+      "around": [
+        {
+          "url": "https://x.com/yusukebe/status/2129156939477385340",
+          "name": "Yusuke Wada",
+          "summary": "「Perl Deployの仕組み」の発表資料を公開"
+        },
+        {
+          "url": "https://x.com/yusukebe/status/2129159522912702637",
+          "name": "Yusuke Wada",
+          "summary": "Void のベストプラクティス「Void Kit」の発表を紹介"
+        },
+        {
+          "url": "https://x.com/yusukebe/status/2129167270840881438",
+          "name": "Yusuke Wada",
+          "summary": "「AIに書き換えを手伝ってもらえる今なら、ロックインは昔ほど重くないかもしれません」という発表の一節に同意"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "title": "Claude モバイルアプリに新 UI と Usage ウィジェット",
+      "summary": "チャット下部に 4 つのタブが出て、サイドバーを開かずに機能へ移動できるようになった。ウィジェットで Usage も表示できる。",
+      "source": "https://x.com/oikon48/status/2129049118970372541"
+    },
+    {
+      "title": "TypeScript 7 の LSP を Claude Code から使うプラグイン",
+      "summary": "tsc --lsp --stdio を Claude Code から使うプラグインを Claude Code 自身が作成。短い JSON 2 つと 19 行のシェルスクリプトで、定義や参照を引ける。",
+      "source": "https://x.com/y_fujisaki/status/2129051886364070346"
+    },
+    {
+      "title": "Cloudflare K2 Consume のシーク処理を最適化",
+      "summary": "シークフェーズを最適化してレイテンシを最大 49% 削減。バックログから回復中のサブスクリプションのスループットが大きく上がる。",
+      "source": "https://x.com/CFchangelog/status/2129199416418427085"
+    },
+    {
+      "title": "Kitesurf が WebMCP とカスタム要素に対応",
+      "summary": "WebMCP、カスタム要素、改善されたレンダリングに対応し、複雑な Web コンポーネントやインタラクティブな UI 状態を扱う AI エージェントを作れる。",
+      "source": "https://x.com/CFchangelog/status/2129327603450327249"
+    }
+  ]
+}
