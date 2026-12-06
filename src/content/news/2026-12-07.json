@@ -1,0 +1,62 @@
+{
+  "stories": [
+    {
+      "title": "Hono v5 の hono/jsx に Signals を入れる PR がマージ",
+      "main": "https://x.com/asip2k25/status/2129499290246717547",
+      "body": "Hono v5 に向けて、hono/jsx に Signals を導入する PR がマージされたことが共有された。リンク先は honojs/hono の PR #5657。",
+      "around": []
+    },
+    {
+      "title": "Vite+ の vp check に --continue-on-error が追加",
+      "main": "https://x.com/voidzerodev/status/2129564267842015646",
+      "body": "これまで vp check は最初に失敗したチェックで止まっていたが、--continue-on-error を付けると有効なチェックをすべて実行するようになった。--fix フラグとも併用でき、VoidZero は AGENTS.md に書いてエージェントのフィードバックループを速めるよう勧めている。",
+      "around": []
+    },
+    {
+      "title": "yusukebe さんがエージェントと図を一緒に見る「Kokuban」を開発中",
+      "main": "https://x.com/yusukebe/status/2129546707637825682",
+      "body": "Yusuke Wada さんが、コーディングエージェントに図を描いてもらい、それを人と一緒に覗き込むためのツール「Kokuban」を作っていると投稿した。",
+      "around": []
+    },
+    {
+      "title": "改変なしの workerd をブラウザで動かし Durable Objects をタブ間で共有",
+      "main": "https://x.com/dylayed/status/2129363388891533657",
+      "body": "Daniel Lee さんが、改変していない workerd を unkernel 経由でブラウザ上で動かし、Durable Objects を複数のタブ間でライブに共有できるようにした。Durable Objects を試し始める手軽な方法として紹介している。",
+      "around": []
+    },
+    {
+      "title": "Steve Faulkner さんが Gmail のフィルタを JavaScript のスクリプトに置き換え",
+      "main": "https://x.com/southpolesteve/status/2129395327014740038",
+      "body": "Steve Faulkner さんが、OpenCode のオートメーションを使って Gmail の受信トレイのルールをすべて JavaScript に置き換えたと投稿した。アプリが決めたフィルタに縛られず、エンドポイントにスクリプトを渡して実行してもらう形のカスタマイズは、Kenton Varda さんが2年前に話していたアイデアだという。",
+      "around": [
+        {
+          "url": "https://x.com/southpolesteve/status/2129329255524053162",
+          "name": "Steve Faulkner",
+          "summary": "OpenCode のオートメーションは毎回 LLM を呼ばず、MCP やツールを JS から呼ぶ codemode スクリプトで、必要なときだけプロンプトを返す"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "title": "ViteConf Advent Calendar 6日目は Oxc の JavaScript printer の話",
+      "summary": "エージェントが書いた Oxc の JavaScript printer を overlook_motel さんが 2 倍速くした経緯を、トーク「Clever is stupid」で語っている。",
+      "source": "https://x.com/voidzerodev/status/2129546687089660318"
+    },
+    {
+      "title": "Cloudflare Connect 2026 で Monetization Gateway の x402 決済をデモ",
+      "summary": "パス単位の Monetization Gateway ルールを設定し、HTTP 402 応答からリトライまでの x402 決済の流れを追うセッション動画が公開された。",
+      "source": "https://x.com/CloudflareDev/status/2129591706488315979"
+    },
+    {
+      "title": "Cloudflare Connect 2026 で Agent Tracing によるトークン消費の調査を紹介",
+      "summary": "短い返答なのに入力トークンが多かった原因が予期しない Web 検索だったことを Agent Tracing で突き止め、SQL クエリをアラートにする方法を見せるセッション。",
+      "source": "https://x.com/CloudflareDev/status/2129636994795847948"
+    },
+    {
+      "title": "Guillermo Rauch さんが vercel board を紹介",
+      "summary": "ローカル・クラウド・ハイブリッドにまたがるエージェントの作業を調整するもので、ハーネスやモデルを問わず手持ちのサブスクリプションを持ち込めるとしている。",
+      "source": "https://x.com/rauchg/status/2129681590657888542"
+    }
+  ]
+}
