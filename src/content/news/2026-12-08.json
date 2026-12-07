@@ -1,0 +1,89 @@
+{
+  "stories": [
+    {
+      "title": "Oxlint の Vue・Svelte・Astro 対応の計画をまとめた umbrella issue が公開",
+      "main": "https://x.com/voidzerodev/status/2129867273754059005",
+      "body": "VoidZero が、Oxlint で Vue・Svelte・Astro などのフレームワーク対応を待つ声に向けて、yusuktan さんの umbrella issue を案内した。計画の詳細と現在の進み具合はこの issue（oxc-project/oxc #30721）で追えるとしている。",
+      "around": []
+    },
+    {
+      "title": "TanStack Oracles を試した記事や動画が相次ぐ",
+      "main": "https://x.com/yug1224/status/2129851761628446939",
+      "body": "TanStack Oracles は、ソフトウェアがどう振る舞うべきかを定義し、実装をその要件に照らしてテストするフレームワークの early preview で、コーディングエージェントがバグを見つけ、チェックを強くしていくのを助けるとされる。ぷーじさんが「仕様を法則で守るテスト」を始めた導入記事を公開し、ほかにも試した記事や解説動画が続いている。",
+      "around": [
+        {
+          "url": "https://x.com/tan_stack/status/2128576101886918883",
+          "name": "TANSTACK",
+          "summary": "TanStack Oracles の early preview を発表"
+        },
+        {
+          "url": "https://x.com/ericclemmons/status/2129635851751842243",
+          "name": "Eric Clemmons 🍊☁️",
+          "summary": "意図を「laws」として書く考え方が気に入り、一晩でセキュリティバグが見つかった"
+        },
+        {
+          "url": "https://x.com/orcdev/status/2130051365346935121",
+          "name": "OrcDev",
+          "summary": "早期テスターとして、使い方とエージェントに自律的に使わせる方法を動画で解説"
+        }
+      ]
+    },
+    {
+      "title": "Bun の次版で 13 個の C/C++ 依存を Rust で書き直し",
+      "main": "https://x.com/bunjavascript/status/2130063300465725720",
+      "body": "Bun の次のバージョンで、zlib、libdeflate、brotli、zstd、libarchive、libjpeg-turbo、libspng、libwebp、libicu、libuv、hdrhistogram、rcedit などの依存の使い方を Rust で書き直した。SIMD は当面 Highway を使った C++ のままとしている。",
+      "around": [
+        {
+          "url": "https://x.com/bunjavascript/status/2115015660292182353",
+          "name": "Bun",
+          "summary": "Brotli・TLS 証明書・QUIC の 3 件のセキュリティアドバイザリを受け、C/C++ 依存の多くを Rust 実装に置き換えると表明（最初は libarchive）"
+        }
+      ]
+    },
+    {
+      "title": "Vitest の vitest doctor で一番速いテスト設定を提案してもらえる",
+      "main": "https://x.com/voidzerodev/status/2129879319916757307",
+      "body": "vitest doctor は、テストを別の pool、isolation、workers などの設定で実際に走らせ、そのプロジェクトで最も速い設定を勧めてくれるコマンド。VoidZero が Vitest を速くする方法として紹介した。",
+      "around": []
+    },
+    {
+      "title": "BASE が Cloudflare Dynamic Workers でユーザー開発アプリを埋め込むプロトタイプ",
+      "main": "https://x.com/yusukebe/status/2129812333484777840",
+      "body": "Cloudflare の Dynamic Workers を使って、ユーザーが開発したアプリを埋め込むプロトタイピングの記事が BASE の開発者ブログに公開され、Yusuke Wada さんが紹介した。",
+      "around": []
+    },
+    {
+      "title": "Cloudflare Optics for Firefox がサイトの耐量子暗号の状態を表示",
+      "main": "https://x.com/CloudflareDev/status/2129940619971977607",
+      "body": "Cloudflare Optics の Firefox 版が、訪れたサイトごとの TLS と耐量子暗号（post-quantum）の状態をツールバーから表示するようになった。Firefox のアドオンとして入手できる。",
+      "around": []
+    }
+  ],
+  "quick": [
+    {
+      "title": "HashiCorp の bot アカウント経由でリリース鍵などの認証情報が流出",
+      "summary": "12月5日に HashiCorp の bot アカウント 2 つが 12 のリポジトリにブランチを push し、CI からリリース鍵や署名用の認証情報が持ち出されたと Aikido が報告した。現時点でリリースに悪意あるコードは見つかっていない。",
+      "source": "https://x.com/AikidoSecurity/status/2129867471049949671"
+    },
+    {
+      "title": "re:Invent の Lambda Web Functions セッションで Hono のアプリを公開",
+      "summary": "Hono のコードとコマンド 1 つで Web アプリがそのまま公開できたという参加レポートが出た。",
+      "source": "https://x.com/dorakemon569/status/2130077501888381197"
+    },
+    {
+      "title": "Cloudflare Connect 2026 で Worker から VPC Service へのバインディングを解説",
+      "summary": "Worker を VPC Service にバインドし、Cloudflare Tunnel がプライベートなホスト名を解決する流れを見せるセッション動画が公開された。",
+      "source": "https://x.com/CloudflareDev/status/2130006930123080189"
+    },
+    {
+      "title": "ccusage の月間アクティブユーザーが 5 万人に",
+      "summary": "最新版を使っているユーザーに限った数字として、ryoppippi さんが ccusage の MAU 50K を報告した。",
+      "source": "https://x.com/ryoppippi/status/2129983936801407002"
+    },
+    {
+      "title": "yusukebe さんが YAPC::Tokyo のブログを公開",
+      "summary": "Yusuke Wada さんが YAPC のふりかえりブログを書いた。",
+      "source": "https://x.com/yusukebe/status/2129731570554843481"
+    }
+  ]
+}
