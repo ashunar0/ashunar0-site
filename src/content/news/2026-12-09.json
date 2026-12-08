@@ -1,0 +1,109 @@
+{
+  "stories": [
+    {
+      "title": "Hono v5 リリース、パッケージは約半分に、エージェント向けの Hono CLI 1.0 も",
+      "main": "https://x.com/honojs/status/2130138379635560496",
+      "body": "Hono のメジャーバージョン v5 が出た。hono パッケージは 1.32 MB から 0.71 MB になり、ESM のみ、ランタイムアダプタは @hono/* パッケージへ分離。Hono JSX の Signals（signal() / computed() / effect()）、値を返すとそのまま Response になり Standard Schema でリクエストとレスポンスを検証できる defineHandler()、dev server なしでアプリを直接読み込むコーディングエージェント向けの Hono CLI 1.0（npx @hono/cli agent-init）が入った。",
+      "around": [
+        {
+          "url": "https://x.com/yusukebe/status/2130140327893999697",
+          "name": "Yusuke Wada",
+          "summary": "久しぶりのメジャーアップ。既存プロジェクトでも agent-init すれば Hono CLI が使える"
+        },
+        {
+          "url": "https://x.com/honojs/status/2130138803163820495",
+          "name": "Hono",
+          "summary": "defineHandler() は Void と同じ形"
+        },
+        {
+          "url": "https://x.com/honojs/status/2130138911154585855",
+          "name": "Hono",
+          "summary": "計測では、Hono を使うとエージェントが書くコードが 30〜40% 減り、トークンも 15〜30% 少なかった"
+        },
+        {
+          "url": "https://x.com/ysknsid25/status/2130292476087083406",
+          "name": "Kanon",
+          "summary": "v5 の defineHandler() は Valibot と組み合わせられ、どちらも小さいので Workers 向き"
+        },
+        {
+          "url": "https://x.com/ryoppippi/status/2130305077114200297",
+          "name": "ryoppippi",
+          "summary": "Hono JSX の Signals に大喜び"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare の新 CLI「cf」が 1.0 GA、wrangler からは cf migrate で移行",
+      "main": "https://x.com/MattieTK/status/2130389078935790041",
+      "body": "Cloudflare の cf CLI が v1.0 になり、新規プロジェクトは cf で始めるのが推奨になった。Forge から生成された 2,900 以上のコマンドで Cloudflare 全体を扱え、設定は型付きの cloudflare.config.ts で書ける。同日に @cloudflare/vite-plugin 2.0 も GA になり、既存の wrangler プロジェクトは cf migrate（--dry-run で事前確認可）で変換できる。",
+      "around": [
+        {
+          "url": "https://x.com/MattieTK/status/2130389083168096316",
+          "name": "Matt 'TK' Taylor",
+          "summary": "最大の変更はプログラマブルな設定ファイル cloudflare.config.ts"
+        },
+        {
+          "url": "https://x.com/MattieTK/status/2130399863716389037",
+          "name": "Matt 'TK' Taylor",
+          "summary": "wrangler は来年早々 cf にリダイレクトされるが、2027 年いっぱいはメンテナンスが続く"
+        },
+        {
+          "url": "https://x.com/irvinebroque/status/2130431042821701857",
+          "name": "Brendan Irvine-Broque",
+          "summary": "新しい API ドキュメントサイトも公開。各 API 操作に対応する CLI コマンドが載っている"
+        },
+        {
+          "url": "https://x.com/ryoppippi/status/2130413831361114499",
+          "name": "ryoppippi",
+          "summary": "移行で Durable Objects が壊れる、CLI を更新するだけなのになぜ DO の移行が要るのかと指摘"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic、Claude の性能を落とすエージェントハーネスのアンチパターンを解説",
+      "main": "https://x.com/ClaudeDevs/status/2130377920824877172",
+      "body": "ClaudeDevs が、Claude の性能を制限してしまうエージェントハーネスのよくあるアンチパターンをまとめたブログ記事を公開した。あわせて、ハーネスの中からそれらを見つけて直すための skill も配布している。",
+      "around": []
+    },
+    {
+      "title": "Cloudflare、完全なポスト量子化の目標を 2029 年から 2027 年に前倒し",
+      "main": "https://x.com/Cloudflare/status/2130364634896978071",
+      "body": "AI が数学で急速に強くなっていることでポスト量子への移行期限が縮まったとして、Cloudflare は完全なポスト量子化の目標を 2029 年から 2027 年に前倒しした。12 月 11 日 12 PM CT に Sharon Goldberg 氏が、何が変わり次に何をすべきかを話す。",
+      "around": []
+    },
+    {
+      "title": "Remix 3.4.0、ルートマッチングと SSR が高速化",
+      "main": "https://x.com/remix_run/status/2130325833692991579",
+      "body": "Remix 3.4.0 が出た。ルートマッチングとサーバーレンダリングの高速化を含む性能改善に加え、新しい <Portal> コンポーネントと serve() ヘルパーが入った。",
+      "around": [
+        {
+          "url": "https://x.com/mjackson/status/2130367801668043175",
+          "name": "MJ",
+          "summary": "3.x はマイナーリリースを月 2〜3 回出していて、回を追うごとに速くなっている"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "title": "Claude Managed Agents と Claude Tag が WAG に対応（ベータ）",
+      "summary": "Workload Authorization Grants は Anthropic が主導・共著したオープン標準で、エージェントが自分の ID でシステムに安全にアクセスできる。",
+      "source": "https://x.com/ClaudeDevs/status/2130359349377986909"
+    },
+    {
+      "title": "Basin SQL の読み取りクエリが最大 65% 高速化",
+      "summary": "メタデータの取得とキャッシュの改善によるもので、設定変更は不要。",
+      "source": "https://x.com/CFchangelog/status/2130339302689091645"
+    },
+    {
+      "title": "Meta の Muse Ember 1.1 が Cloudflare AI Gateway で利用可能に",
+      "summary": "ファイル読み込みやツール呼び出しなど、エージェント型コーディングのサブタスク向けの軽量モデル。ローンチ週は 12 月 15 日（火）深夜まで無料。",
+      "source": "https://x.com/CloudflareDev/status/2130407799406604691"
+    },
+    {
+      "title": "ViteConf Advent Calendar 8 日目は Svelte のカスタムレンダラー",
+      "summary": "paoloricciuti さんが、DOM 以外にネイティブアプリやターミナルにも Svelte を描画するカスタムレンダラーの話をしている。",
+      "source": "https://x.com/voidzerodev/status/2130406073462849933"
+    }
+  ]
+}
