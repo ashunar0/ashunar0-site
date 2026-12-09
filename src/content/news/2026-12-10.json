@@ -1,0 +1,106 @@
+{
+  "stories": [
+    {
+      "title": "Claude Code が Bun による事前コンパイルでネイティブバイナリに",
+      "main": "https://x.com/jarredsumner/status/2130400680649359760",
+      "body": "Bun の Jarred Sumner さんによると、Claude Code が Bun でネイティブコードに事前（AOT）コンパイルされるようになった。メモリと CPU の使用量がそれぞれ 40% 減り、起動は 20% 速く、バイナリは 22% 小さくなった。対象は 2.1.339 からで、Linux と macOS では 540 KB 以上のスタック上限が必要になる。",
+      "around": [
+        {
+          "url": "https://x.com/devtoolboxnews/status/2130472199010087302",
+          "name": "Developer Toolbox",
+          "summary": "2.1.339 からネイティブバイナリで配布。Linux と macOS では 540 KB 以上のスタック上限が必要"
+        },
+        {
+          "url": "https://x.com/axiomxu/status/2130758312870514932",
+          "name": "Axiom Xu",
+          "summary": "コードの書き直しなしでネイティブ化。macOS ではメモリが 59% 減って 135 MiB に"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare R2 の保存料金が 2027 年から約 23% 値上げ",
+      "main": "https://x.com/CFchangelog/status/2130686666004373982",
+      "body": "R2 のストレージ料金が 2027 年 1 月 1 日から 1 GB・月あたり $0.0185 になる。これまでの $0.015 から約 23% の値上げで、理由はハードウェアコストとされる。エグレスは引き続き無料で、既存の従量課金アカウントは 3 月 15 日から新料金になる。",
+      "around": [
+        {
+          "url": "https://x.com/Dig_Deep_Tech/status/2130703403441606986",
+          "name": "Dig Deep Tech",
+          "summary": "$0.015 から $0.0185 へ。既存の従量課金は 3 月 15 日まで旧料金"
+        },
+        {
+          "url": "https://x.com/joho_no_todai/status/2130802924528013713",
+          "name": "情報の灯台",
+          "summary": "新規・再契約は米国時間 1 月 1 日以降の契約開始時から、既存契約は 3 月 15 日から新料金"
+        }
+      ]
+    },
+    {
+      "title": "Hono の WasmRouter を試作、ルート数が多いと RegExpRouter より速い",
+      "main": "https://x.com/yusukebe/status/2130466732703977766",
+      "body": "yusukebe さんが、エージェントに Hono の WasmRouter を実装させてベンチマークを取ったところ、ルート数が多い場合は RegExpRouter より速い結果になったと投稿した。あわせて Rust で Hono のルートを書けるものも作り、画像生成を動かしている。",
+      "around": [
+        {
+          "url": "https://x.com/yusukebe/status/2130494281131725295",
+          "name": "Yusuke Wada",
+          "summary": "Rust で Hono のルートを書けるものを作って画像生成をさせており、等倍速でもかなり速い"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare が security-audit スキルの新版をオープンソースで公開",
+      "main": "https://x.com/Cloudflare/status/2130776611460939935",
+      "body": "Cloudflare が、コーディングエージェントにコードベースのセキュリティバグを探させる security-audit スキルの新版を公開した。Claude Code、Codex、OpenCode で任意のフロンティアモデルと組み合わせて動き、1 回のフル監査にかかるモデル費用は 15〜100 ドル程度とされる。6 月に出た初版は GitHub で 80,000 スターを超えていた。",
+      "around": [
+        {
+          "url": "https://x.com/devtoolboxnews/status/2130766041898983787",
+          "name": "Developer Toolbox",
+          "summary": "Claude Code・Codex・OpenCode で動き、フル監査のモデル費用は 15〜100 ドル"
+        },
+        {
+          "url": "https://x.com/AIphaMeow/status/2130763356160262223",
+          "name": "AlphaMeow",
+          "summary": "6 月版が 80,000 スターを超えたあとの新版で、専用のサイバー向けモデルは不要"
+        }
+      ]
+    },
+    {
+      "title": "Claude の Messages API と Managed Agents に async tools が登場",
+      "main": "https://x.com/ClaudeDevs/status/2130763921577726006",
+      "body": "Anthropic が Messages API と Claude Managed Agents で async tools を公開した。ツールの完了を待たずに Claude が作業を続けられるようになり、テストスイートやデータ取り込み、複雑な検索など数分かかる処理に使うことを想定している。",
+      "around": [
+        {
+          "url": "https://x.com/oikon48/status/2130786383925326258",
+          "name": "Oikon | Claude Code本出しました",
+          "summary": "ツールの実行中でも Claude が他の作業を続けられるようになった"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "title": "Cloudflare Containers に SSH 鍵なしのシェル接続",
+      "summary": "`cf containers ssh` でターミナルを開き、ワークロードをデバッグ・管理できるようになった。スナップショットも CLI と API から一覧・削除できる。",
+      "source": "https://x.com/CFchangelog/status/2130784740168860092"
+    },
+    {
+      "title": "R2 の旧カスタムドメイン API が非推奨に",
+      "summary": "新しい `/domains/custom` エンドポイントへ移行し、リクエストに `enabled` と `zoneId` を含める必要がある。",
+      "source": "https://x.com/CFchangelog/status/2130709248879292482"
+    },
+    {
+      "title": "self-hosted の Claude Managed Agents にリスク検出",
+      "summary": "Claude がセッションを毎日レビューし、認証情報の悪用や外部へのデータ送信といった危険な挙動を検出して知らせる。",
+      "source": "https://x.com/ClaudeDevs/status/2130723893526552608"
+    },
+    {
+      "title": "Cloudflare のパリ拠点で Durable Objects のエラーが増加",
+      "summary": "12 月 9 日 00:27 UTC から、パリ（CDG）で Durable Objects と、D1・Workflows・Containers などそれに依存するサービスのエラーが増えた。",
+      "source": "https://x.com/todd20819743263/status/2130538147138474156"
+    },
+    {
+      "title": "ViteConf Advent Calendar 9 日目は JavaScript エコシステムのセキュリティ",
+      "summary": "e18e の James Garbutt さんが、GitHub Actions の設定ミスやメンテナーのフィッシングで npm パッケージが侵害される問題とその防ぎ方を話すトーク。",
+      "source": "https://x.com/voidzerodev/status/2130718171845767485"
+    }
+  ]
+}
