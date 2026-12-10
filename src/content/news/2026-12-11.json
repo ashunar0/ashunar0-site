@@ -1,0 +1,105 @@
+{
+  "stories": [
+    {
+      "title": "Hono の GitHub で Hono-kun が PR を作り Mizu-kun がレビューする運用が始動",
+      "main": "https://x.com/yusukebe/status/2130890622466949275",
+      "body": "yusukebe さんが、Hono の GitHub 上でエージェントの Hono-kun が PR を作り、Mizu-kun がレビューする流れを本格的に回し始めたと投稿。ローカルで AI から解説を受けて本人が方針を決め、Hono-kun が PR、Mizu-kun がレビュー、最後に本人が approve する分担になっている。",
+      "around": [
+        {
+          "url": "https://x.com/yusukebe/status/2130892253514395674",
+          "name": "Yusuke Wada",
+          "summary": "ローカルのエージェントと連動し、人間が楽をしつつ人間による品質を担保する折衷案だと説明"
+        },
+        {
+          "url": "https://x.com/yusukebe/status/2130893822947479943",
+          "name": "Yusuke Wada",
+          "summary": "AI が「想定外の使い方」をバグとして報告してくるので、想定外の使い方はなるべく潰すのがよいと気づいた"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code 2.1.341、サンドボックスが SSH やクラウドの認証情報を既定で読まなくなる",
+      "main": "https://x.com/ClaudeCodeLog/status/2131038056245272626",
+      "body": "Claude Code 2.1.341 が公開され、CLI の変更は 90 件。短命トークンが必要なゲートウェイ向けに HTTP ヘッダーを足す customHeadersHelper が入り、サンドボックス内のコマンドは保存済みの SSH やクラウドのログイン情報を既定で読まなくなった。allow ルールに一致するコマンドはサンドボックス外で確認なしに再実行されうるため、allowUnsandboxedCommands を false にする設定が共有されている。",
+      "around": [
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2131038069939704149",
+          "name": "Claude Code Changelog",
+          "summary": "2.1.341 の全変更点。compaction の高速化や Windows の Bash 制限なども含む"
+        },
+        {
+          "url": "https://x.com/tongqinxb/status/2131002001089786202",
+          "name": "Bo Qin",
+          "summary": "Bash(npm test) のような allow ルールでサンドボックスが迂回される注意喚起と、allowUnsandboxedCommands: false の対策"
+        },
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2131104295051215246",
+          "name": "Claude Code Changelog",
+          "summary": "次の 2.1.345 がまもなく公開予定"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare Artifacts、公開 3 か月で 4000 万リポジトリに",
+      "main": "https://x.com/CloudflareDev/status/2131038245635215691",
+      "body": "Cloudflare は、今年公開した Artifacts を 3 か月で 4000 万リポジトリまでスケールさせたと発表し、その仕組みを解説するブログ記事を公開した。",
+      "around": []
+    },
+    {
+      "title": "Cloudflare Connect 2026 からコーディングエージェント関連のセッションが続々公開",
+      "main": "https://x.com/CloudflareDev/status/2131093338090528804",
+      "body": "Evan You さんが、不安定なテストはエージェントを同じ検証ループに何度も送り込むとして、変更が本当に壊れたときに一貫したシグナルを返すテストハーネスの必要性を語った。同じく Connect 2026 では、パッケージレジストリや MCP 通信にポリシーをかけるデモや、EmDash のプラグインサンドボックスの話も公開されている。",
+      "around": [
+        {
+          "url": "https://x.com/CloudflareDev/status/2131116748434817091",
+          "name": "Cloudflare Developers",
+          "summary": "AJ Gerstenhaber さんが、エージェントのパッケージ取得を検査してレジストリや MCP 通信にポリシーを適用するデモ"
+        },
+        {
+          "url": "https://x.com/CloudflareDev/status/2131072450783760897",
+          "name": "Cloudflare Developers",
+          "summary": "ascorbic さんが EmDash に、必要な権限を宣言してサンドボックスが強制するプラグインの仕組みを導入"
+        }
+      ]
+    },
+    {
+      "title": "Claude の変更を一覧できる公式 changelog サイトが公開",
+      "main": "https://x.com/oikon48/status/2131062781759967381",
+      "body": "Claude の変更点をまとめて見られる公式の changelog ページ（claude.com/ja/changelog）が公開された。",
+      "around": []
+    },
+    {
+      "title": "Ryan Carniato、JSNation NY でフロントエンドの理想的なアーキテクチャへの答えを発表",
+      "main": "https://x.com/RyanCarniato/status/2130892060253454635",
+      "body": "Ryan Carniato さんが、2 年前に React Summit Amsterdam で問いとして掲げたフロントエンドの理想的なアーキテクチャについて、今年の JSNation NY で「ループを閉じた」とする講演動画を公開した。",
+      "around": []
+    }
+  ],
+  "quick": [
+    {
+      "title": "Cloudflare WAF が HTTP.sys と ASP.NET の CVE に緊急ルールを追加",
+      "summary": "Free と Managed のルールセットに緊急リリースが入り、異常な URL パス経由のコードインジェクションを防ぐルールも追加された。",
+      "source": "https://x.com/CFchangelog/status/2131132062979506370"
+    },
+    {
+      "title": "TypeScript 7.1 RC は Hono の型チェックが 0.63 秒",
+      "summary": "TypeScript 6.0.3 の 9.25 秒に対し 7.1 RC は 0.63 秒。6.0.3 が見逃した 4 件のエラーも検出した。",
+      "source": "https://x.com/dogadze/status/2130995320314298503"
+    },
+    {
+      "title": "Cloudflare Access で /health などのパスを公開に指定できるように",
+      "summary": "セルフホストアプリで特定のパスだけ Access をバイパスでき、別のバイパス用アプリを作る必要がなくなった。",
+      "source": "https://x.com/CFchangelog/status/2131086690668491219"
+    },
+    {
+      "title": "ViteConf Advent Calendar 10 日目は Vite+ の「ツールチェーン税の払い戻し」",
+      "summary": "Alex Lichter さんが、ビルド待ちやツールの接着、アップグレード時の手間を Vite+ で避ける話をした。",
+      "source": "https://x.com/voidzerodev/status/2131136262492893564"
+    },
+    {
+      "title": "yusukebe さんが 12 日の Zennfes Autumn 2026 オフラインで Void を紹介",
+      "summary": "初歩的な内容で、Void が気になる人向けの紹介になる予定。",
+      "source": "https://x.com/yusukebe/status/2130840588908216604"
+    }
+  ]
+}
