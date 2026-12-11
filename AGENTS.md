@@ -10,8 +10,10 @@ Manage the background server with `astro dev stop`, `astro dev status`, and `ast
 
 ## 記事（posts）を書く
 
-記事を書く・直すときは、手を付ける前に **`docs/writing.md` を読む**。置き場所、frontmatter、
-進め方、文体、書かないことをまとめてある。
+記事を書く・直すときは、手を付ける前に次の 2 つを読む。
+
+- **`docs/posting.md`**：置き場所、frontmatter、本文の記法、公開の手順
+- **`docs/writing.md`**：進め方、文体、書かないこと。blog-writer エージェントとして動いているときは読まない（自分のメモリに従う）
 
 ## 登壇資料（talks）の追加
 
