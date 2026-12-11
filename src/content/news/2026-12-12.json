@@ -1,0 +1,99 @@
+{
+  "stories": [
+    {
+      "title": "OpenAI が GPT-6.3 Astra を公開、Codex と API でも提供開始",
+      "main": "https://x.com/OpenAI/status/2131466959531442389",
+      "body": "OpenAI が GPT-6.3 Astra を公開し、ChatGPT Work と Codex で Plus・Pro・Business・Enterprise・Edu 向けに順次提供を始めた。Terminal-Bench 4.1 では Gemini 4 Neon、Opus 5.5、Fable 5.2 を上回り、タスクあたりの推定コストは Opus の 3 分の 1 としている。API の gpt-6.3-astra は GPT-6.2 Astra と同じ標準価格で、1 つのリクエストに最大 1 日かけられる Persistent mode も加わった。",
+      "around": [
+        {
+          "url": "https://x.com/OpenAI/status/2131478545449046096",
+          "name": "OpenAI",
+          "summary": "過去最高のコーディングモデルとし、Terminal-Bench 4.1 で他社モデルを上回ったと発表"
+        },
+        {
+          "url": "https://x.com/OpenAI/status/2131479599213351401",
+          "name": "OpenAI",
+          "summary": "API の gpt-6.3-astra は最速のフロンティアモデルで、価格は GPT-6.2 Astra と同じ"
+        },
+        {
+          "url": "https://x.com/CloudflareDev/status/2131485066761257415",
+          "name": "Cloudflare Developers",
+          "summary": "GPT 6.3 Astra が Cloudflare AI Gateway で使えるようになった"
+        },
+        {
+          "url": "https://x.com/sama/status/2131470192236515461",
+          "name": "Sam Altman",
+          "summary": "ローンチ動画はモデル自身が作ったと紹介"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare Artifacts が GA、Workers Free プランでも利用可能に",
+      "main": "https://x.com/CFchangelog/status/2131403835746701388",
+      "body": "Cloudflare の Artifacts が一般提供（GA）になり、Workers の Free プランにも含まれるようになった。バージョン管理された Git データを保存し、次のビルドやデプロイで使える。",
+      "around": []
+    },
+    {
+      "title": "ブラウザが 2027 年 3 月から P-256 の CA 鍵を拒否へ、Cloudflare が耐量子暗号への対応を解説",
+      "main": "https://x.com/Cloudflare/status/2131443078518972906",
+      "body": "新たに公表された暗号の弱点を受けて耐量子暗号への移行が急がれており、ブラウザは 2027 年 3 月から P-256 の CA 鍵を拒否し始める。Cloudflare はドメインを守るための現在の取り組みと、利用者が取れる手順をまとめた。オリジンサーバーへの接続でも耐量子暗号がデフォルトで有効になっている。",
+      "around": [
+        {
+          "url": "https://x.com/CloudflareDev/status/2131433076521931221",
+          "name": "Cloudflare Developers",
+          "summary": "オリジン接続の耐量子暗号をデフォルトで有効にした展開方法と性能面のトレードオフを解説"
+        },
+        {
+          "url": "https://x.com/PlanetScale/status/2131425078122512723",
+          "name": "PlanetScale",
+          "summary": "耐量子 TLS への移行を背景に、楕円曲線暗号の仕組みをインタラクティブな記事で解説"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare AI Gateway に支出アラート、しきい値でメールや Webhook に通知",
+      "main": "https://x.com/CFchangelog/status/2131479359110463698",
+      "body": "Cloudflare AI Gateway で、支出が割合で決めたしきい値に達したときにメールか Webhook で通知する支出アラートが使えるようになった。1 つのポリシーにつき最大 5 件まで設定でき、上限に達する前にコストを抑えられる。",
+      "around": [
+        {
+          "url": "https://x.com/TeeDevh/status/2131213278861054051",
+          "name": "Vu",
+          "summary": "エージェントが約 23 TB のデータを生成して約 6,000 ドルの請求が来た例を挙げ、予算アラートと Workers・Durable Objects の支出上限の設定を勧める"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic が 2026 年 8 月の Risk Report を更新、AI 研究の自動化とミスアライメントの評価を見直し",
+      "main": "https://x.com/AnthropicAI/status/2131186019987063040",
+      "body": "Anthropic が 2026 年 8 月の Risk Report に 2 つの更新を公開した。最新の社内モデルを受けて、AI による研究の自動化とミスアライメントの 2 つのリスクの評価を見直し、リスクを減らすための方針を説明している。",
+      "around": []
+    }
+  ],
+  "quick": [
+    {
+      "title": "ViteConf Advent Calendar 11 日目は Qwik 2",
+      "summary": "新しいランタイム、Oxc 上で TypeScript に書き直したオプティマイザ、Vite 8 と Rolldown によるビルドを紹介する Shai Reznik さんの講演。",
+      "source": "https://x.com/voidzerodev/status/2131458021100278021"
+    },
+    {
+      "title": "Claude Code 2.1.346 がまもなくリリース",
+      "summary": "Claude Code Changelog が 2.1.346 のリリースが近いと告知した。",
+      "source": "https://x.com/ClaudeCodeLog/status/2131462307179860254"
+    },
+    {
+      "title": "PlanetScale で Postgres のメジャーバージョンアップグレードなどが利用可能に",
+      "summary": "Postgres のメジャーバージョンアップグレード、detachable replicas、新しい Neki クエリプランナーが公開された。",
+      "source": "https://x.com/PlanetScale/status/2131520091691061604"
+    },
+    {
+      "title": "Cloudflare Radar の API で CVE の傾向と EPSS の履歴を取得可能に",
+      "summary": "データは JSON か STIX 2.1 で書き出せる。",
+      "source": "https://x.com/CFchangelog/status/2131388694527459647"
+    },
+    {
+      "title": "Railway が静的サイトを無料でホスト、TanStack Router アプリの選択肢に",
+      "summary": "TanStack が、デプロイパートナーの Railway がグローバル CDN で静的サイトを無料ホストできるようになったと紹介した。",
+      "source": "https://x.com/tan_stack/status/2131175894870077836"
+    }
+  ]
+}
