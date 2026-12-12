@@ -1,0 +1,116 @@
+{
+  "stories": [
+    {
+      "title": "yusukebe さんが Zennfes で「Introducing Void」を発表、資料を公開",
+      "main": "https://x.com/yusukebe/status/2131623836877816103",
+      "body": "yusukebe さんが Zennfes Autumn 2026 のオフライン会場で「Introducing Void」と題して登壇し、発表資料を公開した。会場からは、Hono で先に API だけを作っておき、フルスタックにしたくなったら Void に変えやすいという受け止めや、`npx hono browse /` で Hono CLI からサーバーを起動せずに Web のテストができるという紹介が投稿された。",
+      "around": [
+        {
+          "url": "https://x.com/chomado/status/2131617305142665550",
+          "name": "ちょまど🦕ITエンジニア",
+          "summary": "セッション開始を実況。Void はフルスタック Web アプリを作るためのフレームワーク"
+        },
+        {
+          "url": "https://x.com/utakatakyosui/status/2131621127634243709",
+          "name": "Fill",
+          "summary": "Hono で先に API を作り、フルスタックにしたくなったら Void に変えやすいという理解"
+        },
+        {
+          "url": "https://x.com/Scallion_11/status/2131623170474193045",
+          "name": "yuuki🌱",
+          "summary": "npx hono browse / でサーバーを起動せずに Web のテストができる"
+        }
+      ]
+    },
+    {
+      "title": "Vite の開発サーバーの脆弱性 CVE-2026-140097 が CISA の KEV に追加",
+      "main": "https://x.com/Madrobot_/status/2131698078113821019",
+      "body": "CISA が 12 月 11 日、Vite の脆弱性 CVE-2026-140097（CVSS 9.1）を悪用が確認された脆弱性の一覧（KEV）に追加した。対象は --host や設定の host でネットワークに公開された開発サーバーで、細工した HTTP リクエストでファイルの読み取りやコード実行ができる。修正版は 6.4.6、7.3.8、8.1.7、8.2.5、8.3.7 と vite-plus 1.5.1。",
+      "around": [
+        {
+          "url": "https://x.com/RorixHQ/status/2131741065359057405",
+          "name": "Rorix",
+          "summary": "Unit 42 が公開された開発サーバーでのコマンド実行を確認。更新とシークレットのローテーションを推奨"
+        },
+        {
+          "url": "https://x.com/DFIR_Radar/status/2131541199399891004",
+          "name": "DFIR Radar",
+          "summary": "Rust 製ローダーで Havoc を送り込む攻撃の流れと、調べるべき痕跡を解説"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code 2.1.346、macOS のサンドボックスでリポジトリの clone が可能に",
+      "main": "https://x.com/ClaudeCodeLog/status/2131563675374743689",
+      "body": "Claude Code 2.1.346 が公開され、CLI の変更は 83 件、システムプロンプトの変更は 2 件。macOS 向けに sandbox.allowNewRepositories が加わり、サンドボックス内のコマンドがプロジェクト内で Git リポジトリを clone・作成できるようになった。claude mcp get はシークレットのヘッダーや環境変数の値を [REDACTED] で隠すようになり、50,000 文字を超えるバックグラウンド MCP ツールの結果はファイルに保存される。",
+      "around": [
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2131563687781507575",
+          "name": "Claude Code Changelog",
+          "summary": "2.1.346 の変更点の全一覧"
+        },
+        {
+          "url": "https://x.com/Snak1i/status/2131656759139770782",
+          "name": "Snaki",
+          "summary": "更新後に挙動が変わる 3 点（mcp get の秘匿、claude -p の終了コード、MCP 結果のファイル保存）"
+        },
+        {
+          "url": "https://x.com/oondjh/status/2131883251308363870",
+          "name": "Your Guy Jay",
+          "summary": "2.1.345 では /workflows で p を押すと失敗・停止したワークフローを再開できる"
+        }
+      ]
+    },
+    {
+      "title": "Oxfmt の CSS パーサーがメモリ使用量を 71% 削減",
+      "main": "https://x.com/voidzerodev/status/2131675578101015011",
+      "body": "Oxfmt の裏で動く CSS パーサーを leaysgur さんが改善した。実際の CSS と SCSS 5.8 MB のパースに使うメモリが 155 MB から 44.5 MB に減り、71% の削減になった。その結果、CSS のフォーマットも約 4% 速くなった。",
+      "around": []
+    },
+    {
+      "title": "T3 Code 0.1.16 が公開、4 日間で 1,306 件の変更",
+      "main": "https://x.com/theo/status/2131866365023965508",
+      "body": "T3 Code 0.1.16 が公開され、4 日間で 1,306 件の変更を含み、143 人が貢献した。スレッドグループやポップアウトウィンドウ（いずれもベータ）、サブエージェントパネルが加わり、Codex・Claude・Pi・OpenCode 向けのバックグラウンド compaction では、Codex のテストで停止が 7〜8 秒から約 20ms に縮んだ。GPT-6.3 Astra が Codex の既定モデルになった。",
+      "around": [
+        {
+          "url": "https://x.com/theo/status/2131544821567566130",
+          "name": "Theo - t3.gg",
+          "summary": "大きなモデルの公開があっても、タイムラインの 3 割ほどが T3 Code の話題"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare の Rules で耐量子 TLS かどうかを判定可能に",
+      "main": "https://x.com/CFchangelog/status/2131811530387718568",
+      "body": "Cloudflare の Rules で `cf.tls_client_key_exchange_group` フィールドが使えるようになり、ハイブリッドの耐量子 TLS で接続しているかを判定できる。例として、X25519MLKEM768 を使っていない `/login` へのリクエストをブロックできる。",
+      "around": []
+    }
+  ],
+  "quick": [
+    {
+      "title": "Workers AI で Clef 2 が利用可能に",
+      "summary": "最大 32 枚の画像を扱え、長い入力で大幅に速くなった。",
+      "source": "https://x.com/CFchangelog/status/2131826582667071567"
+    },
+    {
+      "title": "Cloudflare のアカウントを所有ドメインの確認で復旧可能に",
+      "summary": "サイトにトークンファイルか meta タグを置いてドメインの所有を証明すれば、アカウントを復旧できる。",
+      "source": "https://x.com/CFchangelog/status/2131819072375459844"
+    },
+    {
+      "title": "Cloudflare WAF が IIS の認証回避 CVE-2026-105519 の緊急ルールを追加",
+      "summary": "2026-12-11 の緊急リリースで、Free と Managed のルールセットにブロックルールが入った。",
+      "source": "https://x.com/CFchangelog/status/2131849422653063248"
+    },
+    {
+      "title": "Hono Advent Calendar 12 日目は hono-email",
+      "summary": "hayatosc さんが、作り続けてきた hono-email というライブラリについて書いた。",
+      "source": "https://x.com/hayatosc_dev/status/2131578386468540884"
+    },
+    {
+      "title": "syumai さんが Go Connect Day で tsgolint の仕組みを発表",
+      "summary": "tsgolint が typescript-go の非公開 API をどう呼び出しているかについての資料を公開した。",
+      "source": "https://x.com/__syumai/status/2131667123965681814"
+    }
+  ]
+}
