@@ -1,0 +1,121 @@
+{
+  "stories": [
+    {
+      "title": "Rust 製の TypeScript→ネイティブ AOT コンパイラ tsn が公開",
+      "main": "https://x.com/zty0826/status/2132097999769923947",
+      "body": "TennyZhuang さんが、TypeScript をそのままネイティブバイナリにする AOT コンパイラ tsn を公開。型を消さずに Rust 製の TypeScript 7 チェッカー（oxc-project/tsrs）をコンパイラに組み込み、静的型を最適化に使う。HTTP+SQLite の API で 40.7k req/s（Node の 2.08 倍、Bun 比 +38%）を出し、hono・zod・valibot などの npm パッケージも書き換えずに動くとしている。",
+      "around": [
+        {
+          "url": "https://x.com/zty0826/status/2132098019545722956",
+          "name": "TennyZhuang",
+          "summary": "pi coding agent を無改造でコンパイルし e2e 40/40、--version は 38 倍速、RAM は 3 分の 1 など実プロジェクトでの数字"
+        },
+        {
+          "url": "https://x.com/R0u9h/status/2132176075174318376",
+          "name": "LaPh",
+          "summary": "「またTS to nativeのコンパイラ出てきたのか」と引用"
+        }
+      ]
+    },
+    {
+      "title": "Rolldown v1.5.0、ビルド最大 17% 高速化と inline chunks の安定化",
+      "main": "https://x.com/unsafemut/status/2130995963733131349",
+      "body": "Rolldown が v1.4.0 から v1.5.0 に上がり、ビルドは最大 17% 速く、ピークメモリは最大 12% 減った。inline chunks が安定版になり（experimentalInlineCommonChunks → inlineChunks）、WebAssembly の source phase imports で 1 つの import source がブラウザ・Node.js・Workers で動く。isolatedDeclarationPlugin は rolldown-plugin-dts への移行で非推奨になった。",
+      "around": [
+        {
+          "url": "https://x.com/JonathanSchndr/status/2131331829877637298",
+          "name": "Jonathan Schneider",
+          "summary": "CLI ビルドが 13〜20% 速くなり、Vite のビルドも最大 15% 速くなったと紹介"
+        },
+        {
+          "url": "https://x.com/carluve/status/2131429892290212268",
+          "name": "Carlos Luengo",
+          "summary": "Astro 7.5、Vitest 5.2 beta、Oxlint 1.97 と並べて Rolldown 1.5 を紹介"
+        }
+      ]
+    },
+    {
+      "title": "Claude Duet が研究プレビューを終了、待機リストなしで有料プランへ",
+      "main": "https://x.com/riyadbkhsh/status/2132197916286521777",
+      "body": "Anthropic の能動型エージェント Claude Duet が研究プレビューを終え、Pro・Max・Ultra・Team プランで 150 以上の国に待機リストなしで提供された。クラウド上の専用コンピュータで動き、メールやカレンダーを見て頼まれる前にタスクに取りかかる。承認を求める回数は約 3 分の 1 減ったが、支払いと削除の前には引き続き確認する。",
+      "around": [
+        {
+          "url": "https://x.com/ImadChemmam/status/2132174182389588149",
+          "name": "Imad Chemmam",
+          "summary": "提供は 153 か国。Team プランではオーナーが止めない限り 12 月 17 日に有効になる"
+        },
+        {
+          "url": "https://x.com/jpsharada/status/2132228533623869534",
+          "name": "ℵ ᴷᴵᵞᵁˢᴬᴹᴬ ℵ",
+          "summary": "日本の有料プランでも使えるようになったという ITmedia NEWS の記事を紹介"
+        },
+        {
+          "url": "https://x.com/nparisia/status/2132200571570430229",
+          "name": "Nir Parisian",
+          "summary": "Duet から Claude Code のセッションを始められると紹介"
+        }
+      ]
+    },
+    {
+      "title": "ターミナル Rex と Claude Code を組み合わせる使い方が広がる",
+      "main": "https://x.com/malucelli/status/2132232271570870315",
+      "body": "Alexandre Malucelli さんが、コマンドが失敗したら why と打つだけで Claude Code が直前のコマンドと実際の出力を見て対応する小技を公開。Superlogical のターミナル Rex では rex capture でペインを読むので最も相性がよく、tmux や Ghostty でも使える。",
+      "around": [
+        {
+          "url": "https://x.com/1804davey/status/2132113647870607482",
+          "name": "Davey",
+          "summary": "以前は Claude Code + Ghostty、今は Claude Code + Rex"
+        },
+        {
+          "url": "https://x.com/jqbits/status/2131969979981721612",
+          "name": "James Qualls",
+          "summary": "ターミナルエージェント + Rex + Tailscale の組み合わせを推す"
+        },
+        {
+          "url": "https://x.com/samwhoo/status/2131369023338319959",
+          "name": "Sam Rose",
+          "summary": "ある機能を挙げて、Rex の iOS アプリがいちばん好きなターミナルアプリだと投稿"
+        }
+      ]
+    },
+    {
+      "title": "Solid に代表される依存追跡型フロントエンドの系譜図",
+      "main": "https://x.com/calloc134/status/2131986122628825440",
+      "body": "かろっくさんが、Solid に代表される依存追跡型のフロントエンドは 13 年前の再来で技術は螺旋形だ、という主張のためにフロントエンドの系譜史を作成。近年のフレームワークが依存関係を維持して追跡する方式に収束している傾向を指摘している。",
+      "around": [
+        {
+          "url": "https://x.com/R0u9h/status/2132173578527494408",
+          "name": "LaPh",
+          "summary": "系譜図を引用して「Remix 3がどっか行っちゃった」"
+        }
+      ]
+    }
+  ],
+  "quick": [
+    {
+      "title": "Next.js が 12 月 15 日にセキュリティリリース",
+      "summary": "16.5 系に高深刻度 8 件、中 1 件、低 1 件の修正が入る予定。",
+      "source": "https://x.com/learnrealjs/status/2131419776207536533"
+    },
+    {
+      "title": "Hono Advent Calendar 2026 に「Honoでつくるプレゼンテーション」",
+      "summary": "Hono でスライドを作る記事が Hono Advent Calendar 2026 に公開された。",
+      "source": "https://x.com/halqme_dev/status/2132133416862974330"
+    },
+    {
+      "title": "Lambda Web Functions と Aurora DSQL で Hono を動かすワークショップ",
+      "summary": "VPC も DB インスタンスも使わずに Hono を動かすワークショップを Takumi Saito さんが Zenn で公開。",
+      "source": "https://zenn.dev/aws_japan/articles/lambda-web-functions-dsql-workshop"
+    },
+    {
+      "title": "sproutd の次版で serve --watch の再ビルドが約 2 倍速に",
+      "summary": "KV を使う Hono アプリで、保存から新しいビルドの配信まで 21.1 秒から 10.4 秒に。開発ビルドを -O0 でリンクし、保存は inotify で拾う。",
+      "source": "https://x.com/sproutboat/status/2132117463194030354"
+    },
+    {
+      "title": "Cloudflare、重なるメンテナンス作業を制限する仕組みを解説",
+      "summary": "2 つの定例メンテナンスがネットワークの同じ部分を危険にさらしうるため、ほかで障害が起きても容量が残るよう作業の重なりを抑える方法を Kevin Deems さんが説明。",
+      "source": "https://x.com/CloudflareDev/status/2132129415626936813"
+    }
+  ]
+}
