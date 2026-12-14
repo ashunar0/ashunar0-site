@@ -1,0 +1,121 @@
+{
+  "stories": [
+    {
+      "title": "Cloudflare、米 AI 企業と 7 年・86 億ドル超の契約",
+      "main": "https://x.com/Cloudflare/status/2132587293529489645",
+      "body": "Cloudflare が、社名を明かしていない米国の AI 企業と 7 年・86 億ドル超の契約を結んだと発表した。うち 79 億ドルが CPU コンピュートの契約で、構築のために約 23 億ドルの追加設備投資を見込む。最初のキャパシティは 2027 年 Q2 末の予定で、CEO は「これまでで最大の取引だが、これが最大にはならないと思う」と話している。",
+      "around": [
+        {
+          "url": "https://x.com/Swingtrader/status/2132594686556795093",
+          "name": "Swingtrader",
+          "summary": "79 億ドルの CPU 契約は年平均 12 億ドル超、追加の設備投資は約 23 億ドル"
+        },
+        {
+          "url": "https://x.com/wallstengine/status/2132591565449347389",
+          "name": "Wall St Engine",
+          "summary": "今四半期に約 11.5 億ドルを投じる見込みで、四半期の売上予想 8.75 億ドルを上回る"
+        },
+        {
+          "url": "https://x.com/wallstengine/status/2132607286464172509",
+          "name": "Wall St Engine",
+          "summary": "CEO が相手を「フロンティア AI ラボの一つ」と表現し、需要が殺到していると発言"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare Everywhere、自社のデータセンターで Cloudflare の基盤を動かせるように",
+      "main": "https://x.com/Cloudflare/status/2132588046964904155",
+      "body": "Cloudflare が新しい提供形態「Cloudflare Everywhere」を発表した。選ばれた組織が、自社のデータセンターやプライベートクラウドなど自分で管理するインフラの上で、Cloudflare プラットフォームの構成要素を動かせる。",
+      "around": [
+        {
+          "url": "https://x.com/ftr_investors/status/2132591873071927674",
+          "name": "The Future Investors",
+          "summary": "86 億ドル契約と同時の発表で、プラットフォームや AI エージェントを自社環境で動かせると紹介"
+        }
+      ]
+    },
+    {
+      "title": "Vite の CVE-2026-140097 を突き、AI コーディングツールのログインを盗むバックドア",
+      "main": "https://x.com/BrianMiller_8/status/2132565453075849571",
+      "body": "--host などでネットワークに公開された Vite の開発サーバーを狙う /_sw_rpc バックドアを、Lupovis のハニーポットが捉えた。Claude Code、Codex、Antigravity、Gemini CLI のログイン情報を最初に探し、Ctrl+C でも止まらない。脆弱性そのものは 11 月 10 日から修正済み。",
+      "around": [
+        {
+          "url": "https://x.com/MikeShipsApps/status/2132576556958855427",
+          "name": "Mike Ships Apps",
+          "summary": "~/.claude/.credentials.json と ~/.codex/auth.json を先に取る。止まらない dev サーバーが兆候で、npx vite --version で確認を"
+        },
+        {
+          "url": "https://x.com/StalwartCoder/status/2132539869440422366",
+          "name": "Abhishek (key/value)",
+          "summary": "Claude Code のキーチェーン項目も最初に狙われる"
+        },
+        {
+          "url": "https://x.com/Darkfibr3/status/2132578631184761266",
+          "name": "DarkFibre",
+          "summary": "ストックホルムのセンサーで、12 月 13 日の v1 から 14 日の v2 へ攻撃が変化していく様子を観測"
+        }
+      ]
+    },
+    {
+      "title": "Claude Code 2.1.347、/eval-builder で REVIEW.md の効果を過去の PR で確かめられるように",
+      "main": "https://x.com/ClaudeCodeLog/status/2132569132830765070",
+      "body": "Claude Code 2.1.347 が公開され、CLI の変更は 109 件、システムプロンプトの変更は 1 件。有料プラン向けベータの /eval-builder は、過去のプルリクエストに /code-review を走らせ、REVIEW.md の変更が効いているかを試せる。rm でホームフォルダやディスク全体、トップレベルのシステムフォルダを消す操作もブロックするようになった。",
+      "around": [
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2132569146609070149",
+          "name": "Claude Code Changelog",
+          "summary": "auto mode がブロックした操作を許可するプロンプトの追加など、変更履歴の詳細"
+        },
+        {
+          "url": "https://x.com/ClaudeCodeLog/status/2132569161377186190",
+          "name": "Claude Code Changelog",
+          "summary": "バックグラウンドの MCP タスクの状態を一度だけ確かめる McpTaskCheck ツールが追加"
+        },
+        {
+          "url": "https://x.com/nyxienyxie/status/2132604342381207845",
+          "name": "Nyxie",
+          "summary": "/eval-builder で過去の PR を選び、同じ /code-review を回して比べる流れを紹介"
+        }
+      ]
+    },
+    {
+      "title": "Cloudflare Vite plugin v2、wrangler.jsonc から型付きの cloudflare.config.ts へ",
+      "main": "https://x.com/voidzerodev/status/2132605798714839386",
+      "body": "ViteConf Advent Calendar の 14 日目として、James Opstad さんの講演「Cloudflare Vite plugin v2: typed configuration and the new cf CLI」が紹介された。wrangler.jsonc に代わって型付きの cloudflare.config.ts で設定し、新しい cf CLI と合わせて人とエージェント両方の開発体験を上げるという内容。",
+      "around": []
+    },
+    {
+      "title": "Ryan Dahl、Durable Objects のモデルをセルフホストのランタイムに持ち込む",
+      "main": "https://x.com/CloudflareDev/status/2132544399360057451",
+      "body": "Cloudflare Developers が、Ryan Dahl さんの講演を紹介した。オブジェクトごとに SQLite データベースを持たせるところから始め、オブジェクト単位のストレージからバックアップまで、Durable Objects のモデルをセルフホストのランタイムで実現するのに必要なことを解説している。",
+      "around": []
+    }
+  ],
+  "quick": [
+    {
+      "title": "yusukebe さんの自家製エージェントワークスペース",
+      "summary": "大量の Issue/PR を捌くために作ったもので、Claude や Codex など複数のエージェントが会話し、一緒に黒板を覗き込み、ターミナルへのコマンド渡しやブラウザでのスライド表示・編集もこなす。",
+      "source": "https://x.com/yusukebe/status/2132403865362575744"
+    },
+    {
+      "title": "AI Coding Meetup #4 が 12 月 21 日に LayerX で開催",
+      "summary": "「OSSメンテナと話す2026年の変化とこれから」と題し、yusukebe さんが OSS 開発について対談する。",
+      "source": "https://x.com/yusukebe/status/2132338342289367279"
+    },
+    {
+      "title": "Kent C. Dodds さんの Kody、Durable Objects でジョブと出力を管理",
+      "summary": "エージェントを乗り換えてもスクリプトやメモリ、自動化を持ち運べるよう、Durable Objects でジョブを管理し出力を保存する。",
+      "source": "https://x.com/CloudflareDev/status/2132522002359742931"
+    },
+    {
+      "title": "Magic Transit の Programmable Flow Protection が GA",
+      "summary": "pfp-verifier で検証した C プログラムで独自の UDP トラフィックをフィルタでき、ローカルでのテストや PCAP の再生もできる。",
+      "source": "https://x.com/Cloudflare/status/2132476971456004394"
+    },
+    {
+      "title": "#layerx_frontend で「なぜ ESLint を Rust で書き直さないのか」の議論が紹介",
+      "summary": "syumai さんが eslint/eslint の Discussion #21626 を取り上げ、Oxlint の JS Plugin を入れると遅くなる点にも触れた。",
+      "source": "https://x.com/__syumai/status/2132434116390047757"
+    }
+  ]
+}
