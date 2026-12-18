@@ -1,6 +1,6 @@
 ---
-title: TypeScript 7.1 の content mapper
-description: TypeScript 7.1 で入った content mapper を、Astro のブログで実際に試しながら紹介します。
+title: TypeScript 7.1 の content mapper で、.vue も .astro も tsc だけで型チェックできる！
+description: TypeScript 7.1 で入った content mapper の仕組みと使い方を、このブログ（Astro）で試しながら紹介します。tsc だけで済む型チェック、TypeScript の中身に手を入れない作り、Go でも Rust でも同じ content mapper が使える話をします。
 pubDate: 2026-12-19
 tags: [TypeScript]
 draft: false
